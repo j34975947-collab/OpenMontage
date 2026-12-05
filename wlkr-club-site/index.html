@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>wlkr.club</title>
+<meta name="description" content="wlkr club is a creative studio and clothing brand from Lebanon. Hoodies $25, T-shirts $17, bundles from $45, plus Ralph Lauren cable knits. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap"></noscript>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--bg:#fff;--ink:#1a63ff;--band:#fff;--band-ink:#1a63ff;--soft:#f4f4f2;--line:rgba(0,0,0,.12);
+--font:"Outfit","Avenir Next","Century Gothic","Trebuchet MS",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{overflow-x:clip;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--font)}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+.ann{background:var(--band);color:var(--band-ink);overflow:hidden;white-space:nowrap;font-weight:600;font-size:.9rem}
+.track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.seq{display:flex;align-items:center;padding:.55rem 0}
+.t{padding:0 1.1rem}
+.sep{width:.4rem;height:.4rem;background:currentColor;flex:none}
+.top{display:grid;grid-template-columns:3rem 1fr 3rem;align-items:center;max-width:72rem;margin:0 auto;padding:1.25rem 1.25rem .75rem}
+.burger{width:2.75rem;height:2.75rem;background:none;border:0;padding:.55rem;display:grid;align-content:center;gap:.4rem;cursor:pointer}
+.burger span{height:3px;background:currentColor;border-radius:2px;transition:width .25s}
+.burger span:nth-child(2){width:70%}
+.burger:hover span:nth-child(2){width:100%}
+.brand{justify-self:center}
+.brand img{display:block;width:min(52vw,14rem);height:auto;animation:drop .9s cubic-bezier(.2,.9,.3,1) both}
+.ig{justify-self:end;display:grid;place-items:center;width:2.75rem;height:2.75rem}
+.intro{padding:1.5rem 0 0}
+h2{margin:0 0 .35rem;font:700 clamp(2rem,6vw,3rem)/1 var(--font);letter-spacing:-.02em}
+.sub{margin:0 0 1.5rem;max-width:30rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem 1rem;padding-bottom:3.5rem}
+.card{display:block;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.pic{display:block;aspect-ratio:1;padding:6%}
+.pic img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 14px rgba(0,0,0,0.171));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover .pic img,.card:focus-visible .pic img{transform:translateY(-6px) rotate(-1.5deg) scale(1.04)}
+.lab{display:flex;flex-direction:column;gap:.1rem;margin-top:.5rem;font-weight:600;line-height:1.3}
+.lab .pr{font-weight:400}
+.js .rv{opacity:0}
+.js .rv.in{animation:rise .75s cubic-bezier(.2,.8,.2,1) var(--d,0ms) both}
+.band{background:var(--band);color:var(--band-ink)}
+#bundles{padding:3.5rem 0}
+.bundles{display:grid;gap:1rem}
+.bundle{border:2px solid var(--band-ink);border-radius:1rem;padding:1.4rem;transition:background .3s,color .3s}
+.bundle p{margin:0}
+.bundle .n{font-weight:600}
+.bundle .pr{font:700 3.4rem/1.05 var(--font);letter-spacing:-.02em}
+.bundle .was{margin:.15rem 0 1.1rem}
+.bundle:hover{background:var(--band-ink);color:var(--band)}
+.bundle:hover .btn{background:var(--band);color:var(--band-ink);border-color:var(--band)}
+.btn{display:inline-block;padding:.8rem 1.35rem;border:2px solid var(--band-ink);border-radius:999px;background:var(--band-ink);color:var(--band);font-weight:600;text-decoration:none;transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--band-ink)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;padding:1.5rem 0 2rem;border-top:1px solid var(--line)}
+.x{position:absolute;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;display:grid;place-items:center;border:0;border-radius:50%;background:var(--band-ink);color:var(--band);cursor:pointer;z-index:2}
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.scrim.open{opacity:1;visibility:visible;transition:opacity .3s}
+.menu{position:fixed;top:0;bottom:0;left:0;z-index:50;width:min(20rem,86vw);background:var(--band);color:var(--band-ink);padding:calc(env(safe-area-inset-top,0px) + 4.5rem) 1.5rem calc(env(safe-area-inset-bottom,0px) + 1.5rem);transform:translateX(-100%);visibility:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s .4s}
+.menu.open{transform:none;visibility:visible;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.menu a{display:block;padding:.4rem 0;font:700 2.2rem/1.2 var(--font);letter-spacing:-.02em;text-decoration:none}
+.menu a:hover{text-decoration:underline;text-underline-offset:6px}
+.menu .menu-small{margin-top:2rem;padding-top:1.25rem;border-top:1px solid currentColor}
+.menu .menu-small a{font:600 1rem/1.4 var(--font);letter-spacing:0;padding:.35rem 0}
+.menu .x{top:calc(env(safe-area-inset-top,0px) + .75rem)}
+dialog{border:0;padding:0;margin:auto 0 0;width:100%;max-width:100%;max-height:92dvh;overflow-y:auto;background:var(--band);color:var(--band-ink);border-radius:1.25rem 1.25rem 0 0}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog[open]{animation:pop .4s cubic-bezier(.2,.9,.3,1.05)}
+dialog[open]::backdrop{animation:fade .3s}
+dialog.out{animation:out .18s ease-in forwards}
+dialog.out::backdrop{animation:fadeout .18s forwards}
+.m-img{aspect-ratio:1;max-height:46dvh;width:100%;overflow:hidden;padding:6%;background:var(--soft)}
+.m-img img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 16px 16px rgba(0,0,0,0.171))}
+.m-info{padding:1.25rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom,0px))}
+.m-info p{margin:0 0 .6rem}
+.m-info h3{margin:0;padding-right:2.5rem;font:700 clamp(1.8rem,5vw,2.4rem)/1.05 var(--font);letter-spacing:-.02em}
+.m-info .m-price{margin:.3rem 0 1rem;font:700 1.7rem/1 var(--font)}
+.m-info .m-bundle{margin:1rem 0 1.1rem;font-weight:600}
+.m-info .hint{margin:.9rem 0 0;font-size:.9rem}
+.sizes{display:flex;gap:.5rem;margin:.1rem 0 0}
+.sizes button{min-width:2.9rem;height:2.9rem;padding:0 .5rem;border:2px solid var(--band-ink);border-radius:999px;background:transparent;font-weight:600;cursor:pointer;transition:background .2s,color .2s}
+.sizes button[aria-pressed="true"]{background:var(--band-ink);color:var(--band)}
+.qty{display:inline-flex;align-items:center;gap:.25rem;border:2px solid var(--band-ink);border-radius:999px;padding:.15rem}
+.qty button{width:2.5rem;height:2.5rem;border:0;border-radius:50%;background:transparent;font-size:1.3rem;font-weight:600;cursor:pointer}
+.qty button:hover{background:var(--band-ink);color:var(--band)}
+.qty output{min-width:2rem;text-align:center;font-weight:700;font-size:1.1rem}
+.m-total{margin:.9rem 0 0;font-weight:600}
+.hint.warn{color:#c00018;font-weight:600}
+.sizes.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));z-index:100;max-width:min(26rem,calc(100% - 2rem));padding:.85rem 1.2rem;border-radius:1rem;background:#1a63ff;color:#fff;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);transform:translate(-50%,200%);transition:transform .35s cubic-bezier(.2,.9,.3,1.1),visibility 0s .35s}
+.toast.show{visibility:visible;transform:translate(-50%,0);transition:transform .35s cubic-bezier(.2,.9,.3,1.1)}
+
+.m-img{position:relative;padding:0!important}
+.gal{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.gal::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;height:100%;margin:0;position:relative;overflow:hidden;scroll-snap-align:start}
+.m-img .sl img{position:absolute;inset:7%;width:86%;height:86%;object-fit:contain;filter:drop-shadow(0 16px 16px rgba(0,0,0,0.171))}
+.m-img .sl.zoom img{inset:0;width:100%;height:100%;filter:none;transform:scale(1.85);transform-origin:50% 44%}
+.sl.zoom.tee img{transform-origin:50% 40%}
+.sl.poster{background:#fff}
+.sl.poster .pn{position:absolute;left:6%;top:6%;right:6%;font:700 clamp(2.6rem,11vw,4.6rem)/.86 var(--font);letter-spacing:-.05em;color:var(--ink);text-transform:lowercase;overflow-wrap:anywhere}
+.m-img .sl.poster img{inset:auto -4% -6% auto;width:74%;height:74%;transform:rotate(-9deg)}
+.sl.poster .pb{position:absolute;left:6%;bottom:12%;font-weight:700;color:var(--ink)}
+.m-img .sl.photo img{inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:none}
+.sl.photo.fab img{object-position:50% 50%}
+.sl figcaption{position:absolute;left:.75rem;bottom:.75rem;padding:.25rem .7rem;border-radius:999px;background:#1a63ff;color:#fff;font-size:.8rem;font-weight:600}
+.dots{position:absolute;left:0;right:0;bottom:.85rem;display:flex;justify-content:center;gap:.45rem;pointer-events:none}
+.dots button{pointer-events:auto;width:.6rem;height:.6rem;padding:0;border:2px solid #111;border-radius:999px;background:transparent;cursor:pointer;transition:width .25s,background .25s}
+.dots button[aria-selected="true"]{width:1.6rem;background:#111}
+.ga{position:absolute;top:50%;width:2.6rem;height:2.6rem;margin-top:-1.3rem;border:0;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 2px 10px rgba(0,0,0,.15);color:var(--ink);font-size:1.6rem;line-height:1;cursor:pointer;display:none}
+.ga.prev{left:.6rem}.ga.next{right:.6rem}
+@media (hover:hover){.m-img:hover .ga{display:grid;place-items:center}}
+@media (min-width:48rem){
+.grid{grid-template-columns:repeat(3,1fr);gap:2rem 1.25rem}
+.bundles{grid-template-columns:repeat(3,1fr)}
+dialog{margin:auto;width:min(60rem,calc(100% - 3rem));max-height:min(42rem,90dvh);min-height:min(32rem,86dvh);border-radius:1.25rem;overflow:hidden}
+dialog[open]{display:grid;grid-template-columns:1fr 1fr}
+.m-img{position:relative;aspect-ratio:auto;max-height:none}
+.m-img img{position:absolute;inset:7%;width:86%;height:86%}
+.m-info{padding:2.25rem;overflow-y:auto}
+}
+@media (min-width:72rem){.grid{grid-template-columns:repeat(4,1fr)}}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;padding:.5rem 1.25rem 0}
+.tab{padding:.6rem 1.15rem;border:2px solid var(--ink);border-radius:999px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .25s,color .25s}
+.tab span{font-weight:400;margin-left:.3rem}
+.tab:hover{background:rgba(0,0,0,.06)}
+.tab[aria-current="page"]{background:var(--ink);color:var(--bg)}
+.page[hidden]{display:none}
+/* ---------- home ---------- */
+.hero{position:relative;height:calc(100svh - 7.5rem);min-height:34rem;overflow:hidden;display:grid;place-items:center;text-align:center;isolation:isolate}
+.pile{position:absolute;inset:0;z-index:-1}
+.pz{position:absolute;width:clamp(5.5rem,20vw,11.5rem);transform:translate(calc(var(--px,0)*var(--z)*1px),calc(var(--py,0)*var(--z)*1px));transition:transform .25s ease-out}
+.pz .fall{animation:fall 1.1s cubic-bezier(.3,1.35,.5,1) var(--dl) both}
+.pz img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 18px rgba(0,0,0,0.19));transform:rotate(var(--r));animation:bob 5s ease-in-out calc(var(--dl) + 1.2s) infinite alternate}
+@keyframes fall{0%{opacity:0;transform:translateY(-115vh) rotate(calc(var(--r)*-3)) scale(1.25)}60%{opacity:1}100%{transform:none}}
+@keyframes bob{to{transform:rotate(calc(var(--r) + 2deg)) translateY(-6px)}}
+.hero-in{position:relative;padding:0 1.25rem}
+.big{margin:0;font:700 clamp(3.4rem,15vw,9rem)/.9 var(--font);letter-spacing:-.045em;}
+.big .w{display:inline-block;white-space:nowrap}
+.big .l{display:inline-block;animation:pop-l .8s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(.9s + var(--i)*45ms)}
+.big .l:hover{animation:jig .5s}
+@keyframes pop-l{from{opacity:0;transform:translateY(.6em) rotate(-18deg) scale(.4)}}
+@keyframes jig{30%{transform:translateY(-.12em) rotate(-8deg)}60%{transform:translateY(.04em) rotate(5deg)}}
+.tag{margin:1.25rem auto 1.5rem;max-width:22rem;font-size:clamp(1.1rem,3.6vw,1.4rem);font-weight:600;animation:up .7s 1.7s both}
+.ctas{display:flex;justify-content:center;animation:up .7s 1.9s both}
+.alt-link{margin:1rem 0 0;font-weight:600;animation:up .7s 2.1s both}
+.alt-link a{text-underline-offset:5px}
+.hero-in::before{content:"";position:absolute;inset:-3rem -2rem;z-index:-1;background:radial-gradient(closest-side,rgba(255,255,255,.9),rgba(255,255,255,0));pointer-events:none}
+@keyframes up{from{opacity:0;transform:translateY(1.2rem)}}
+.cta{display:inline-block;padding:1rem 1.8rem;border:2px solid var(--ink);border-radius:999px;font-weight:700;font-size:1.05rem;text-decoration:none;background:rgba(255,255,255,.6);backdrop-filter:blur(6px);transition:transform .2s,background .2s,color .2s}
+.cta:hover{transform:translateY(-3px);background:var(--ink);color:var(--bg)}
+.cta.solid{background:var(--ink);color:var(--bg)}
+.cta.solid:hover{background:transparent;color:var(--ink)}
+.scroll-cue{position:absolute;bottom:1rem;left:50%;width:1.6rem;height:2.6rem;margin-left:-.8rem;border:2px solid var(--ink);border-radius:1rem;animation:up .7s 2.6s both}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:.45rem;width:.3rem;height:.55rem;margin-left:-.15rem;border-radius:.2rem;background:var(--ink);animation:cue 1.6s infinite}
+@keyframes cue{60%{transform:translateY(.8rem);opacity:0}100%{opacity:0}}
+.strips{padding:2.5rem 0 1rem;overflow:hidden}
+.strip{display:flex;width:max-content;transform:rotate(var(--tilt)) translateX(calc(var(--s,0)*var(--dir)*.35px))}
+.strip+.strip{margin-top:1.25rem}
+.strip .rail{display:flex;gap:1rem;padding-right:1rem;animation:rail var(--sp) linear infinite;animation-direction:var(--ad)}
+.strip img{height:clamp(6.5rem,20vw,11rem);width:auto;filter:drop-shadow(0 12px 12px rgba(0,0,0,0.171));transition:transform .3s}
+.strip img:hover{transform:scale(1.12) rotate(-4deg)}
+@keyframes rail{to{transform:translateX(-50%)}}
+.words{padding:.9rem 0;background:var(--band);color:var(--band-ink);overflow:hidden;transform:rotate(-2deg) scale(1.06);margin:2rem 0 1rem}
+.words .rail{display:flex;width:max-content;animation:rail 22s linear infinite}
+.words span{font:700 clamp(2.4rem,9vw,5rem)/1 var(--font);letter-spacing:-.03em;padding:0 .6em;white-space:nowrap}
+.words span:nth-child(even){color:transparent;-webkit-text-stroke:2px var(--band-ink)}
+.lanes{display:grid;gap:1rem;padding:3rem 0}
+.lane{position:relative;display:block;min-height:22rem;border:1px solid var(--line);border-radius:1.25rem;overflow:hidden;text-decoration:none;background:var(--soft);transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s}
+.lane:hover{transform:translateY(-6px);background:#ededea}
+.lane h3{position:absolute;left:1.4rem;top:1.1rem;margin:0;font:700 clamp(2.4rem,8vw,3.6rem)/1 var(--font);letter-spacing:-.03em;z-index:2}
+.lane p{position:absolute;left:1.4rem;bottom:1.1rem;margin:0;font-weight:700;font-size:1.15rem;z-index:2}
+.lane .stack{position:absolute;inset:4.5rem 1rem 3rem}
+.lane .stack img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 16px 16px rgba(0,0,0,0.19));opacity:0;transform:scale(.85) rotate(-6deg);transition:opacity .5s,transform .6s cubic-bezier(.2,1.3,.4,1)}
+.lane .stack img.on{opacity:1;transform:none}
+.outro{padding:2rem 0 4rem;text-align:center}
+.outro .big2{margin:0 0 1.25rem;font:700 clamp(2.4rem,9vw,5rem)/.95 var(--font);letter-spacing:-.04em}
+@media (min-width:48rem){.lanes{grid-template-columns:repeat(3,1fr)}.lane{min-height:28rem}.lane h3{font-size:clamp(2rem,3.4vw,2.8rem)}}
+.tabs[hidden]{display:none}
+.legal{max-width:44rem;padding:2rem 1.25rem 3rem}
+.legal h2:focus{outline:none}
+.legal h2{margin-bottom:.5rem}
+.legal h3{margin:1.75rem 0 .4rem;font-size:1.2rem}
+.legal p,.legal li{margin:0 0 .6rem;line-height:1.6}
+.legal ul{padding-left:1.2rem;margin:0 0 .6rem}
+.legal .upd{margin-bottom:1.5rem}
+.fill{background:rgba(0,0,0,.06);border-bottom:2px dashed currentColor;padding:0 .2em}
+.legal-links{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}
+.biz{flex-basis:100%;margin:0;font-size:.95rem}
+.page.enter{animation:pagein .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes pagein{from{opacity:0;transform:translateY(1rem)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes drop{from{opacity:0;transform:translateY(-.9rem) scale(.95)}}
+@keyframes rise{from{opacity:0;transform:translateY(1.75rem)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(2.5rem) scale(.96)}to{opacity:1;transform:none}}
+@keyframes out{to{opacity:0;transform:translateY(1.5rem) scale(.97)}}
+@keyframes fade{from{opacity:0}}
+@keyframes fadeout{to{opacity:0}}
+/* ---------- size guide ---------- */
+.sz-row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.sg-link{padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.sub .sg-link{margin-left:.25rem}
+#sg .sg-in{padding:1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom,0px))}
+#sg h3{margin:0 3.25rem .3rem 0;font:700 clamp(1.9rem,6vw,2.5rem)/1 var(--font);letter-spacing:-.02em}
+#sg .sg-sub{margin:0 0 1rem}
+.sg-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--band-ink);border-radius:999px;padding:.15rem}
+.seg button{border:0;background:none;padding:.45rem .95rem;border-radius:999px;font-weight:600;cursor:pointer;transition:background .2s,color .2s}
+.seg button[aria-pressed="true"]{background:var(--band-ink);color:var(--band)}
+.sg-grid{display:grid;gap:1.25rem}
+.sg-fig{margin:0;border-radius:1rem;background:var(--soft);color:var(--ink);padding:1rem}
+.sg-fig svg{display:block;width:100%;height:auto;max-height:18rem}
+.sg-fig [data-k]{display:none}
+.sg-fig.k-hoodie [data-k="hoodie"],.sg-fig.k-tee [data-k="tee"]{display:inline}
+.sg-fig .g{fill:#fff;stroke:#111;stroke-width:2;stroke-linejoin:round}
+.sg-fig .m{cursor:pointer}
+.sg-fig .m line{stroke:#111;stroke-width:2;stroke-dasharray:5 4;opacity:.5;transition:opacity .2s,stroke-width .2s}
+.sg-fig .m circle{fill:#111;opacity:.5;transition:opacity .2s}
+.sg-fig .m text{fill:var(--ink);font:700 13px var(--font);opacity:.7;transition:opacity .2s}
+.sg-fig .m.on line{opacity:1;stroke-width:3.5;stroke-dasharray:none}
+.sg-fig .m.on circle,.sg-fig .m.on text{opacity:1}
+.sg-fig figcaption{margin-top:.6rem;font-size:.85rem;line-height:1.45;opacity:.9}
+.sg-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.sg-table th,.sg-table td{padding:.6rem .4rem;text-align:center;border-bottom:1px solid var(--line)}
+.sg-table thead th{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+.sg-table th:first-child{text-align:left}
+.sg-table tbody tr{cursor:pointer;transition:background .2s,color .2s}
+.sg-table tbody tr:hover{background:rgba(0,0,0,.05)}
+.sg-table tbody tr.on{background:var(--band-ink);color:var(--band)}
+.sg-table .hl{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.sg-find{margin-top:1.25rem;padding:1.1rem;border:2px solid var(--band-ink);border-radius:1rem}
+.sg-find h4{margin:0 0 .8rem;font-size:1.15rem}
+.sg-range{display:grid;gap:.2rem;margin-bottom:.8rem}
+.sg-range label{display:flex;justify-content:space-between;gap:1rem;font-weight:600}
+.sg-range output{font-weight:400}
+.sg-range input{width:100%;accent-color:var(--band-ink)}
+.sg-rec{margin:.9rem 0 0;font-weight:600}
+.sg-rec b{font-size:1.5rem}
+.sg-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.sg-actions .btn{cursor:pointer}
+.sg-note{font-size:.88rem;margin:1.1rem 0 0;opacity:.9}
+@media (min-width:48rem){
+#sg{width:min(54rem,calc(100% - 3rem));min-height:0;max-height:min(48rem,92dvh);overflow-y:auto}
+#sg[open]{display:block}
+#sg .sg-in{padding:2.25rem}
+.sg-grid{grid-template-columns:1fr 1.15fr;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1}}
+/* ---------- cart + design studio (added) ---------- */
+.sizes{flex-wrap:wrap}
+.m-btns{display:flex;flex-wrap:wrap;gap:.6rem}
+.m-btns .btn,#cart .btn,#cust .btn{cursor:pointer}
+.btn.ghost{background:transparent;color:var(--band-ink)}
+.btn.ghost:hover{background:var(--band-ink);color:var(--band)}
+.cx-link{padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer;margin-left:.25rem}
+#cart [hidden],#cust [hidden],.cart-n[hidden]{display:none!important}
+.pic svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 14px 14px rgba(0,0,0,0.171));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover .pic svg,.card:focus-visible .pic svg{transform:translateY(-6px) rotate(-1.5deg) scale(1.04)}
+.cart-fab{border:1px solid var(--line)!important;position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:30;width:3.5rem;height:3.5rem;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:var(--band);color:var(--band-ink);box-shadow:0 8px 24px rgba(0,0,0,0.171);cursor:pointer;transition:transform .2s}
+.cart-fab:hover{transform:scale(1.07)}
+.cart-fab.bump{animation:cbump .5s}
+@keyframes cbump{30%{transform:scale(1.25) rotate(-8deg)}60%{transform:scale(.94)}}
+.cart-n{position:absolute;top:-.3rem;right:-.3rem;min-width:1.4rem;height:1.4rem;padding:0 .3rem;display:grid;place-items:center;border-radius:999px;background:#e1251b;color:#fff;font:700 .8rem/1 var(--font);box-shadow:0 0 0 2px var(--bg)}
+.cart-spacer{height:4.5rem}
+/* cart dialog */
+#cart .ct-in{padding:1.5rem 1.25rem calc(1.5rem + env(safe-area-inset-bottom,0px))}
+#cart h3{margin:0 3.25rem .9rem 0;font:700 clamp(1.9rem,6vw,2.5rem)/1 var(--font);letter-spacing:-.02em}
+.ct-list{list-style:none;margin:0;padding:0}
+.ct-item{display:grid;grid-template-columns:5rem 1fr auto;gap:.9rem;align-items:start;padding:1rem 0;border-top:1px solid var(--line)}
+.ct-pic{aspect-ratio:1;border-radius:.8rem;background:var(--soft);padding:.3rem;overflow:hidden}
+.ct-pic img,.ct-pic svg{display:block;width:100%;height:100%;object-fit:contain}
+.ct-name{margin:0;font-weight:700;line-height:1.25}
+.ct-meta{margin:.15rem 0 .55rem;font-size:.9rem;line-height:1.4;opacity:.85}
+.ct-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+.ct-item .qty button{width:2rem;height:2rem;font-size:1.1rem}
+.ct-item .qty output{min-width:1.6rem;font-size:1rem}
+.ct-price{font-weight:700}
+.ct-rm{width:2.2rem;height:2.2rem;display:grid;place-items:center;padding:0;border:2px solid var(--band-ink);border-radius:50%;background:transparent;cursor:pointer;transition:background .2s,color .2s}
+.ct-rm:hover{background:var(--band-ink);color:var(--band)}
+.ct-empty{margin:0 0 1rem}
+.ct-go{display:flex;flex-wrap:wrap;gap:.6rem}
+.ct-sum{margin:.4rem 0 0;padding-top:.9rem;border-top:2px solid var(--band-ink)}
+.ct-line{display:flex;justify-content:space-between;gap:1rem;margin:0 0 .3rem}
+.ct-line.tot{margin-top:.5rem;font:700 1.6rem/1.2 var(--font);letter-spacing:-.01em}
+.ct-note{margin:.8rem 0 1.1rem;font-size:.9rem;line-height:1.45}
+.ct-act{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.2rem}
+/* design studio */
+.cx-fig{position:absolute;inset:0;padding:5%}
+.cx-fig svg{display:block;width:100%;height:100%;filter:drop-shadow(0 16px 16px rgba(0,0,0,0.171))}
+.cx-cap{position:absolute;left:.75rem;bottom:.75rem;padding:.25rem .7rem;border-radius:999px;background:#1a63ff;color:#fff;font-size:.8rem;font-weight:600}
+@media (max-width:47.99rem){#cust .m-img{position:sticky;top:0;z-index:1;max-height:36dvh}}
+.cx-row{margin:0 0 1rem}
+.m-info .cx-lab{display:block;margin:0 0 .4rem;font-weight:700}
+.cx-lab span{font-weight:400}
+.cx-sw{display:flex;flex-wrap:wrap;gap:.6rem}
+.cx-sw button{width:2.3rem;height:2.3rem;padding:0;border:2px solid var(--band-ink);border-radius:50%;cursor:pointer;transition:box-shadow .2s}
+.cx-sw button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--band),0 0 0 5px var(--band-ink)}
+.cx-in{display:block;width:100%;padding:.65rem .85rem;border:2px solid var(--band-ink);border-radius:.85rem;background:transparent;color:inherit;font:inherit;resize:vertical}
+.cx-in::placeholder{color:inherit;opacity:.55}
+.cx-row input[type=range]{display:block;width:100%;accent-color:var(--band-ink)}
+.cx-art{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
+.m-info .cx-fn{margin:.5rem 0 0;font-size:.9rem;overflow-wrap:anywhere}
+.m-info .cx-tip{margin:.5rem 0 0;font-size:.85rem;opacity:.85}
+@media (min-width:48rem){
+#cart{width:min(36rem,calc(100% - 3rem));min-height:0;max-height:min(46rem,92dvh);overflow-y:auto}
+#cart[open]{display:block}
+#cart .ct-in{padding:2.25rem}
+#cust{height:min(42rem,90dvh)}
+#cust[open]{grid-template-rows:minmax(0,1fr)}
+}
+/* ---------- clean white theme + ralph lauren (added) ---------- */
+.ann,.words,.band{--band:#111;--band-ink:#5b93ff}
+.words{margin:2.5rem 0 1.5rem}
+.top{border-bottom:1px solid var(--line);margin-bottom:.75rem}
+.pic{background:transparent}
+.rl-h{margin:1.5rem 0 1rem;font:600 .8rem/1 var(--font);letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:1rem}
+.rl-h::after{content:"";flex:1;height:1px;background:var(--line)}
+.rl-tag{display:inline-block;margin:0 0 .6rem;font:600 .75rem/1 var(--font);letter-spacing:.16em;text-transform:uppercase;opacity:.6}
+#page-rl .grid{padding-bottom:2rem}
+#page-rl .grid:last-child{padding-bottom:3.5rem}
+.m-img{background:var(--soft)}
+.lab .pr{opacity:.75}
+</style>
+</head>
+<body id="top">
+<div class="ann" role="region" aria-label="Announcement"><div class="track"><div class="seq"><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span></div><div class="seq" aria-hidden="true"><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span><span class="t">Season collection</span><span class="sep"></span><span class="t">Hoodies $25</span><span class="sep"></span><span class="t">T-shirts $17</span><span class="sep"></span><span class="t">Bundles: 2 for $45</span><span class="sep"></span><span class="t">New: Ralph Lauren knits</span><span class="sep"></span></div></div></div>
+<header class="top">
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <a class="brand" href="#home"><img src="images/logo.webp" fetchpriority="high" width="791" height="273" alt="wlkr club creative studio"></a>
+  <a class="ig" href="https://www.instagram.com/wlkr.club" target="_blank" rel="noopener noreferrer" aria-label="wlkr.club on Instagram"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+</header>
+<main>
+  <nav class="tabs" id="tabs" aria-label="Collections">
+    <a class="tab" href="#hoodies" data-page="hoodies">Hoodies<span>$25</span></a>
+    <a class="tab" href="#tees" data-page="tees">T-shirts<span>$17</span></a>
+    <a class="tab" href="#ralph" data-page="ralph">Ralph Lauren<span class="rl-from"></span></a>
+  </nav>
+  <div class="page" id="page-home" hidden>
+  <section class="hero" aria-label="wlkr club">
+    <div class="pile" id="pile" aria-hidden="true"></div>
+    <div class="hero-in">
+      <h1 class="big" aria-label="Shop the collection"><span class="w" aria-hidden="true"><span class="l" style="--i:0">s</span><span class="l" style="--i:1">h</span><span class="l" style="--i:2">o</span><span class="l" style="--i:3">p</span></span> <span class="w" aria-hidden="true"><span class="l" style="--i:5">t</span><span class="l" style="--i:6">h</span><span class="l" style="--i:7">e</span></span><br><span class="w" aria-hidden="true"><span class="l" style="--i:9">c</span><span class="l" style="--i:10">o</span><span class="l" style="--i:11">l</span><span class="l" style="--i:12">l</span><span class="l" style="--i:13">e</span><span class="l" style="--i:14">c</span><span class="l" style="--i:15">t</span><span class="l" style="--i:16">i</span><span class="l" style="--i:17">o</span><span class="l" style="--i:18">n</span></span></h1>
+      <p class="tag">Hoodies $25, T-shirts $17 and new Ralph Lauren knits.</p>
+      <div class="ctas"><a class="cta solid" href="#hoodies">Shop the collection</a></div>
+      <p class="alt-link"><a href="#tees">T-shirts</a> · <a href="#ralph">Ralph Lauren</a></p>
+    </div>
+  </section>
+  <div class="strips" aria-hidden="true">
+    <div class="strip" style="--tilt:-4deg;--dir:-1"><div class="rail" id="rail1" style="--sp:38s;--ad:normal"></div></div>
+    <div class="strip" style="--tilt:-4deg;--dir:1"><div class="rail" id="rail2" style="--sp:44s;--ad:reverse"></div></div>
+  </div>
+  <div class="words" aria-hidden="true"><div class="rail" id="words"></div></div>
+  <div class="wrap">
+    <div class="lanes">
+      <a class="lane rv" href="#hoodies"><h3>hoodies</h3><div class="stack" data-src="P"></div><p>All $25, bundles from $45</p></a>
+      <a class="lane rv" href="#tees"><h3>t-shirts</h3><div class="stack" data-src="T"></div><p>All $17</p></a>
+      <a class="lane rv" href="#ralph"><h3>ralph lauren</h3><div class="stack" data-src="R"></div><p class="rl-lane"></p></a>
+    </div>
+    <div class="outro rv">
+      <p class="big2">join the club.</p>
+      <a class="cta solid" href="https://www.instagram.com/wlkr.club" target="_blank" rel="noopener noreferrer">Follow @wlkr.club</a>
+    </div>
+  </div>
+  </div>
+  <div class="page" id="page-hoodies" hidden>
+  <section class="intro" id="collection">
+    <div class="wrap">
+      <h2>hoodie collection</h2>
+      <p class="sub">All hoodies are $25. Tap one to see the details. <button type="button" class="sg-link" data-sgk="hoodie" aria-haspopup="dialog">Size guide</button> <button type="button" class="cx-link" data-cxopen="hoodie" aria-haspopup="dialog">Design your own</button></p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+  <section id="bundles" class="band">
+    <div class="wrap">
+      <h2>bundles</h2>
+      <p class="sub">Mix and match any designs and save.</p>
+      <div class="bundles"><article class="bundle"><p class="n">2 hoodies for</p><p class="pr">$45</p><p class="was">instead of <s>$50</s></p><a class="btn" href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></article><article class="bundle"><p class="n">3 hoodies for</p><p class="pr">$65</p><p class="was">instead of <s>$75</s></p><a class="btn" href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></article><article class="bundle"><p class="n">4 hoodies for</p><p class="pr">$80</p><p class="was">instead of <s>$100</s></p><a class="btn" href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></article></div>
+    </div>
+  </section>
+  </div>
+  <div class="page" id="page-tees" hidden>
+  <section class="intro">
+    <div class="wrap">
+      <h2>t-shirt collection</h2>
+      <p class="sub">All T-shirts are $17. Tap one to see the details. <button type="button" class="sg-link" data-sgk="tee" aria-haspopup="dialog">Size guide</button> <button type="button" class="cx-link" data-cxopen="tee" aria-haspopup="dialog">Design your own</button></p>
+      <div class="grid" id="grid-tees"></div>
+    </div>
+  </section>
+  </div>
+  <div class="page" id="page-rl" hidden>
+  <section class="intro">
+    <div class="wrap">
+      <p class="rl-tag">New in</p>
+      <h2>ralph lauren</h2>
+      <p class="sub">Polo Ralph Lauren cable knits. Tap one to see the details.</p>
+      <h3 class="rl-h">Quarter-zips</h3>
+      <div class="grid" id="grid-rl-zip"></div>
+      <h3 class="rl-h">Crewneck sweaters</h3>
+      <div class="grid" id="grid-rl-crew"></div>
+    </div>
+  </section>
+  </div>
+  <div class="page" id="page-refunds" hidden>
+  <section class="wrap legal"><h2>refund policy</h2><p class="upd">Last updated November 25, 2026</p><p>We want you to love what you ordered. If something isn't right, here's how it works.</p>
+<h3>Returns</h3><p>You can return unworn, unwashed items with their tags within 14 days of delivery. Message us on WhatsApp <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">+961 81 125 034</a> to start a return.</p>
+<h3>Refunds</h3><p>Once we receive and check the item, we refund the item price within 7 days in cash or by the same method you paid with. The delivery fee is not refundable, unless the item was wrong or faulty.</p>
+<h3>Wrong or faulty items</h3><p>If we sent the wrong size or the item is damaged, tell us within 7 days with a photo and we'll replace it or refund you in full, including shipping.</p>
+<h3>Exchanges</h3><p>Want a different size? Message us and we'll swap it while stock lasts.</p>
+<h3>Bundles</h3><p>If you return part of a bundle, we refund the difference between what you paid and the regular price of the items you keep.</p></section>
+  </div>
+  <div class="page" id="page-privacy" hidden>
+  <section class="wrap legal"><h2>privacy policy</h2><p class="upd">Last updated November 25, 2026</p><p>This page explains what personal data wlkr club collects and why.</p>
+<h3>What we collect</h3><ul><li>When you order through WhatsApp: your WhatsApp name and number, your messages, and the delivery name and address you give us.</li></ul>
+<p>This website itself has no forms, accounts or analytics, and it doesn't ask you for any personal data.</p>
+<h3>Why we use it</h3><p>Only to process and deliver your order, answer your questions, and handle returns. We don't sell your data or use it for advertising.</p>
+<h3>Who we share it with</h3><ul><li>The delivery company, so they can bring your order.</li><li>WhatsApp (Meta), because orders happen in WhatsApp chats. WhatsApp's own privacy policy covers that.</li><li>Google, which serves this site's font and receives your IP address when the page loads.</li></ul>
+<h3>How long we keep it</h3><p>Order details are kept for 12 months, or longer if the law requires it for accounting.</p>
+<h3>Your rights</h3><p>You can ask us to see, correct or delete your data at any time by messaging us on WhatsApp <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">+961 81 125 034</a>.</p>
+<h3>Contact</h3><p>wlkr club, Lebanon, WhatsApp <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">+961 81 125 034</a>.</p></section>
+  </div>
+  <div class="page" id="page-terms" hidden>
+  <section class="wrap legal"><h2>terms & conditions</h2><p class="upd">Last updated November 25, 2026</p><p>These terms apply when you buy from wlkr club. By placing an order, you agree to them.</p>
+<h3>Orders</h3><p>Orders are placed by sending us a message on WhatsApp. An order is confirmed once we reply to confirm it and you pay cash on delivery.</p>
+<h3>Prices</h3><p>Prices are in US dollars and include any applicable taxes. The delivery fee depends on your area and we tell you the exact amount in WhatsApp before you confirm. Bundle prices apply when all items are ordered together.</p>
+<h3>Delivery</h3><p>We deliver to all of Lebanon, usually within 2–4 working days of confirmation.</p>
+<h3>Products</h3><p>We show each design as accurately as we can, but colors can look slightly different on different screens.</p>
+<h3>Returns</h3><p>See our <a href="#refunds">refund policy</a>.</p>
+<h3>Designs</h3><p>All designs and content on this site belong to wlkr club. Please don't copy or reuse them without permission.</p>
+<h3>Law</h3><p>These terms are governed by the laws of Lebanon.</p>
+<h3>Contact</h3><p>wlkr club, Lebanon, WhatsApp <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">+961 81 125 034</a>.</p></section>
+  </div>
+  <div class="page" id="page-cookies" hidden>
+  <section class="wrap legal"><h2>cookie policy</h2><p class="upd">Last updated November 25, 2026</p><p>This website doesn't set any cookies and doesn't use analytics, advertising or tracking tools.</p>
+<p>The site loads its font from Google Fonts, which receives your IP address and browser details when the page loads. You can read <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's privacy policy</a>.</p>
+<p>The Instagram and WhatsApp links take you to those apps, which set their own cookies under Meta's policies.</p>
+<p>If we ever add cookies or tracking, we'll update this page and ask for your consent first.</p>
+<p>Questions: WhatsApp <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">+961 81 125 034</a>.</p></section>
+  </div>
+</main>
+<div class="wrap">
+  <footer>
+    <p class="biz">wlkr club · WhatsApp <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">+961 81 125 034</a></p>
+    <nav class="legal-links" aria-label="Policies"><a href="#refunds">Refund policy</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms &amp; conditions</a><a href="#cookies">Cookie policy</a></nav>
+    <span>© 2026 wlkr club</span>
+    <a href="https://www.instagram.com/wlkr.club" target="_blank" rel="noopener noreferrer">@wlkr.club</a>
+  </footer>
+</div>
+<div class="cart-spacer" aria-hidden="true"></div>
+<div class="scrim" id="scrim"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<nav class="menu" id="menu" aria-label="Menu">
+  <button class="x" type="button" aria-label="Close menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <a href="#home">Home</a>
+  <a href="#hoodies">Hoodies</a>
+  <a href="#tees">T-shirts</a>
+  <a href="#ralph">Ralph Lauren</a>
+  <a href="#bundles">Bundles</a>
+  <a href="#size-guide" id="menu-sg" aria-haspopup="dialog">Size guide</a>
+  <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a href="https://www.instagram.com/wlkr.club" target="_blank" rel="noopener noreferrer">Instagram</a>
+  <div class="menu-small"><a href="#refunds">Refund policy</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms &amp; conditions</a><a href="#cookies">Cookie policy</a></div>
+</nav>
+<dialog id="dlg" aria-labelledby="m-name">
+  <button class="x" type="button" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="m-img">
+    <div class="gal" id="gal" tabindex="0" aria-label="Photos, swipe for more">
+    </div>
+    <button class="ga prev" type="button" aria-label="Previous photo">‹</button><button class="ga next" type="button" aria-label="Next photo">›</button>
+    <div class="dots" role="tablist" aria-label="Choose photo"></div>
+  </div>
+  <div class="m-info">
+    <h3 id="m-name"></h3>
+    <p class="m-price" id="m-price">$25</p>
+    <p id="m-desc"></p>
+    <p><b>Color</b> <span id="m-color"></span></p>
+    <p id="m-print"><b>Print</b> Back</p>
+    <p class="sz-row"><b>Size</b><button type="button" class="sg-link" id="sg-open" aria-haspopup="dialog">Size guide</button></p>
+    <div class="sizes" role="group" aria-label="Size"><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">2XL</button><button type="button" aria-pressed="false">3XL</button></div>
+    <p style="margin-top:1rem"><b>Quantity</b></p>
+    <div class="qty" role="group" aria-label="Quantity"><button type="button" id="q-minus" aria-label="Decrease quantity">−</button><output id="q-val" aria-live="polite">1</output><button type="button" id="q-plus" aria-label="Increase quantity">+</button></div>
+    <p class="m-total" id="m-total"></p>
+    <p class="m-bundle" id="m-bundle">Take two: 2 hoodies for $45 instead of $50.</p>
+    <div class="m-btns"><button class="btn" type="button" id="m-add">Add to cart</button><a class="btn" id="m-order" href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a></div>
+    <p class="hint" id="m-hint"></p>
+  </div>
+</dialog>
+<dialog id="sg" aria-labelledby="sg-title">
+  <button class="x" type="button" aria-label="Close size guide"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="sg-in">
+    <h3 id="sg-title">size guide</h3>
+    <p class="sg-sub">Garment measured flat, in <span id="sg-uname">centimetres</span>. Tap a size to see it on the drawing.</p>
+    <div class="sg-bar">
+      <div class="seg" role="group" aria-label="Product"><button type="button" data-sk="hoodie" aria-pressed="true">Hoodies</button><button type="button" data-sk="tee" aria-pressed="false">T-shirts</button></div>
+      <div class="seg" role="group" aria-label="Units"><button type="button" data-su="cm" aria-pressed="true">cm</button><button type="button" data-su="in" aria-pressed="false">inches</button></div>
+    </div>
+    <div class="sg-grid">
+      <figure class="sg-fig k-hoodie" id="sg-fig">
+        <svg viewBox="-15 0 240 200" role="img" aria-label="Where to measure: A chest, B length, C sleeve">
+          <g data-k="hoodie">
+            <path class="g" d="M74,30 Q72,6 100,6 Q128,6 126,30"/>
+            <path class="g" d="M74,30 Q100,46 126,30 L156,40 Q172,48 178,88 L192,168 L171,173 L157,102 L157,188 L43,188 L43,102 L29,173 L8,168 L22,88 Q28,48 44,40 Z"/>
+            <path class="g" d="M68,142 L132,142 L140,172 L60,172 Z"/>
+            <g class="m" data-m="0"><line x1="46" y1="112" x2="154" y2="112"/><circle cx="46" cy="112" r="3"/><circle cx="154" cy="112" r="3"/><text x="80" y="106" text-anchor="middle"></text></g>
+            <g class="m" data-m="1"><line x1="118" y1="38" x2="118" y2="185"/><circle cx="118" cy="38" r="3"/><circle cx="118" cy="185" r="3"/><text x="123" y="132"></text></g>
+            <g class="m" data-m="2"><line x1="159" y1="44" x2="182" y2="168"/><circle cx="159" cy="44" r="3"/><circle cx="182" cy="168" r="3"/><text x="190" y="112"></text></g>
+          </g>
+          <g data-k="tee">
+            <path class="g" d="M72,24 Q100,42 128,24 L168,40 L192,82 L162,96 L156,82 L156,186 L44,186 L44,82 L38,96 L8,82 L32,40 Z"/>
+            <g class="m" data-m="0"><line x1="47" y1="106" x2="153" y2="106"/><circle cx="47" cy="106" r="3"/><circle cx="153" cy="106" r="3"/><text x="80" y="100" text-anchor="middle"></text></g>
+            <g class="m" data-m="1"><line x1="118" y1="33" x2="118" y2="183"/><circle cx="118" cy="33" r="3"/><circle cx="118" cy="183" r="3"/><text x="123" y="140"></text></g>
+            <g class="m" data-m="2"><line x1="170" y1="43" x2="189" y2="80"/><circle cx="170" cy="43" r="3"/><circle cx="189" cy="80" r="3"/><text x="185" y="36"></text></g>
+          </g>
+        </svg>
+        <figcaption><b>A</b> chest, armpit to armpit · <b>B</b> length, top of shoulder to hem · <b>C</b> sleeve, shoulder seam to cuff</figcaption>
+      </figure>
+      <div>
+        <table class="sg-table">
+          <thead><tr><th scope="col">Size</th><th scope="col" data-m="0">A · Chest</th><th scope="col" data-m="1">B · Length</th><th scope="col" data-m="2">C · Sleeve</th></tr></thead>
+          <tbody id="sg-body"></tbody>
+        </table>
+        <div class="sg-find">
+          <h4>find my size</h4>
+          <div class="sg-range"><label for="sg-h">Your height <output id="sg-hv" for="sg-h"></output></label><input type="range" id="sg-h" min="150" max="205" step="1" value="175"></div>
+          <div class="sg-range"><label for="sg-w">Your weight <output id="sg-wv" for="sg-w"></output></label><input type="range" id="sg-w" min="40" max="130" step="1" value="70"></div>
+          <div class="seg" role="group" aria-label="How you like it to fit"><button type="button" data-sf="0" aria-pressed="true">Regular fit</button><button type="button" data-sf="1" aria-pressed="false">Oversized</button></div>
+          <p class="sg-rec" id="sg-rec" aria-live="polite"></p>
+          <div class="sg-actions"><button class="btn" type="button" id="sg-use" hidden>Choose this size</button><a class="btn" id="sg-shop" href="#hoodies" hidden>Shop hoodies</a></div>
+        </div>
+      </div>
+    </div>
+    <p class="sg-note">All sizes are unisex. Between two sizes? Go up one for a relaxed fit. Still not sure? Message us on <a href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer">WhatsApp</a> and we'll help you pick.</p>
+  </div>
+</dialog>
+<button class="cart-fab" id="cart-fab" type="button" aria-haspopup="dialog" aria-label="Open cart, empty"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cart-n" id="cart-n" hidden>0</span></button>
+<dialog id="cart" aria-labelledby="cart-title">
+  <button class="x" type="button" aria-label="Close cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="ct-in">
+    <h3 id="cart-title">your cart</h3>
+    <div id="cart-list"></div>
+    <div id="cart-sum"></div>
+    <p class="ct-note" id="cart-note" hidden></p>
+    <div class="ct-act"><a class="btn" id="cart-order" href="https://wa.me/96181125034" target="_blank" rel="noopener noreferrer" hidden>Order on WhatsApp</a><button class="cx-link" type="button" id="cart-clear" hidden>Clear cart</button></div>
+  </div>
+</dialog>
+<dialog id="cust" aria-labelledby="cx-title">
+  <button class="x" type="button" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="m-img"><div class="cx-fig" id="cx-fig"></div><span class="cx-cap" id="cx-cap"></span></div>
+  <div class="m-info">
+    <h3 id="cx-title">design your own</h3>
+    <p class="m-price" id="cx-price"></p>
+    <p>Pick a garment, add your text or artwork and watch it update. We confirm every detail with you on WhatsApp before printing.</p>
+    <div class="cx-row"><p class="cx-lab">Garment</p><div class="seg" role="group" aria-label="Garment"><button type="button" data-cxk="hoodie" aria-pressed="true">Hoodie</button><button type="button" data-cxk="tee" aria-pressed="false">T-shirt</button></div></div>
+    <div class="cx-row"><p class="cx-lab">Color <span id="cx-cn"></span></p><div class="cx-sw" id="cx-gc" role="group" aria-label="Garment color"></div></div>
+    <div class="cx-row"><p class="cx-lab">Print on</p><div class="seg" role="group" aria-label="Print side"><button type="button" data-cxs="Front" aria-pressed="true">Front</button><button type="button" data-cxs="Back" aria-pressed="false">Back</button></div></div>
+    <div class="cx-row"><label class="cx-lab" for="cx-text">Your text</label><textarea class="cx-in" id="cx-text" rows="2" maxlength="60" placeholder="Up to 3 short lines"></textarea></div>
+    <div class="cx-row"><p class="cx-lab">Font</p><div class="seg" id="cx-fonts" role="group" aria-label="Font"></div></div>
+    <div class="cx-row"><p class="cx-lab">Text color <span id="cx-tn"></span></p><div class="cx-sw" id="cx-tc" role="group" aria-label="Text color"></div></div>
+    <div class="cx-row"><label class="cx-lab" for="cx-ts">Text size</label><input type="range" id="cx-ts" min="0" max="100" value="55"></div>
+    <div class="cx-row"><p class="cx-lab">Artwork</p>
+      <div class="cx-art"><button class="btn ghost" type="button" id="cx-up">Upload image</button><button class="cx-link" type="button" id="cx-rm" hidden>Remove</button></div>
+      <p class="cx-fn" id="cx-fn" hidden></p>
+      <p class="cx-tip">PNG, JPG, WebP or GIF. A PNG with a transparent background looks best. This is for the preview: after you order, send the original file in the WhatsApp chat so we can print it sharp.</p>
+      <input type="file" id="cx-file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+    </div>
+    <div class="cx-row" id="cx-asr" hidden><label class="cx-lab" for="cx-as">Artwork size</label><input type="range" id="cx-as" min="30" max="100" value="80"></div>
+    <div class="cx-row"><p class="cx-lab">Size</p><div class="sizes" id="cx-sizes" role="group" aria-label="Size"></div></div>
+    <div class="cx-row"><p class="cx-lab">Quantity</p><div class="qty" role="group" aria-label="Quantity"><button type="button" id="cx-qm" aria-label="Decrease quantity">−</button><output id="cx-qv" aria-live="polite">1</output><button type="button" id="cx-qp" aria-label="Increase quantity">+</button></div></div>
+    <div class="cx-row"><label class="cx-lab" for="cx-notes">Notes <span>(optional)</span></label><input class="cx-in" id="cx-notes" maxlength="140" placeholder="Anything we should know?"></div>
+    <p class="m-total" id="cx-total"></p>
+    <div class="m-btns"><button class="btn" type="button" id="cx-add">Add to cart</button></div>
+    <p class="hint" id="cx-hint"></p>
+  </div>
+</dialog>
+<script>
+(function(){
+const P=[{"name": "House Music", "color": "Navy", "desc": "A handwritten list across the back: house music, Porsche, Hermès, St. Tropez, champagne, old money, tennis.", "img": "images/hoodies/house-music.webp", "slug": "house-music", "thumb": "images/hoodies/house-music-sm.webp"}, {"name": "Heart", "color": "Navy", "desc": "One huge white heart across the back, with a small red heart in the corner.", "img": "images/hoodies/heart.webp", "slug": "heart", "thumb": "images/hoodies/heart-sm.webp"}, {"name": "See You in Ehden", "color": "White", "desc": "“See you in Ehden?” in script, with the Arabic name in green. Now & forever, representing wlkr society.", "img": "images/hoodies/see-you-in-ehden.webp", "slug": "see-you-in-ehden", "thumb": "images/hoodies/see-you-in-ehden-sm.webp"}, {"name": "Après Ski", "color": "Off-white", "desc": "Riding stories on an après ski: a skier, a mountain range and a classic sports car in navy line art.", "img": "images/hoodies/apres-ski.webp", "slug": "apres-ski", "thumb": "images/hoodies/apres-ski-sm.webp"}, {"name": "Big Dreams", "color": "Black", "desc": "Big dreams, good music & expensive taste, signed wlkr Culture®.", "img": "images/hoodies/big-dreams.webp", "slug": "big-dreams", "thumb": "images/hoodies/big-dreams-sm.webp"}, {"name": "Hors Piste", "color": "White", "desc": "Hors piste, après ski. A vintage ski goggle print reflecting a snowy mountain range.", "img": "images/hoodies/hors-piste.webp", "slug": "hors-piste", "thumb": "images/hoodies/hors-piste-sm.webp"}, {"name": "Gran Prix ’21", "color": "White", "desc": "Monte Carlo, Gran Prix ’21: a top-down F1 car surrounded by hand-drawn red lettering.", "img": "images/hoodies/gran-prix-21.webp", "slug": "gran-prix-21", "thumb": "images/hoodies/gran-prix-21-sm.webp"}, {"name": "Polo Club", "color": "White", "desc": "Navy polo riders in a distressed print, with wlkrsociety, since 1939.", "img": "images/hoodies/polo-club.webp", "slug": "polo-club", "thumb": "images/hoodies/polo-club-sm.webp"}, {"name": "Maison de Monaco", "color": "White", "desc": "A bold red heart with Maison de Monaco set across it in black.", "img": "images/hoodies/maison-de-monaco.webp", "slug": "maison-de-monaco", "thumb": "images/hoodies/maison-de-monaco-sm.webp"}, {"name": "Notre Succès", "color": "Navy", "desc": "La Moritz, Notre Succès, Walker club 1992, in white serif and script.", "img": "images/hoodies/notre-succes.webp", "slug": "notre-succes", "thumb": "images/hoodies/notre-succes-sm.webp"}, {"name": "We Pray for Cars", "color": "Black", "desc": "“We don’t pray for love, we just pray for cars.” Red lettering, wlkrsociety.", "img": "images/hoodies/we-pray-for-cars.webp", "slug": "we-pray-for-cars", "thumb": "images/hoodies/we-pray-for-cars-sm.webp"}, {"name": "Porsche Yacht Champagne", "color": "Black", "desc": "Porsche. Yacht. Champagne. A sports car, a yacht and a bottle of bubbly, signed wlkr society.", "img": "images/hoodies/porsche-yacht-champagne.webp", "slug": "porsche-yacht-champagne", "thumb": "images/hoodies/porsche-yacht-champagne-sm.webp"}, {"name": "Peace Out", "color": "White", "desc": "“Peace out” over a red star with an all-seeing eye and two peace-sign hands, with WLKR CLUB creative studio.", "img": "images/hoodies/peace-out.webp", "slug": "peace-out", "thumb": "images/hoodies/peace-out-sm.webp"}, {"name": "C’est Pas Grave", "color": "White", "desc": "“C’est pas grave, it’s iconic.” in bold red lettering.", "img": "images/hoodies/cest-pas-grave.webp", "slug": "cest-pas-grave", "thumb": "images/hoodies/cest-pas-grave-sm.webp"}, {"name": "What the Fuck Is Matcha", "color": "Black", "desc": "Hand-painted light-blue lettering across the back, with a tequila bottle and a champagne bottle.", "img": "images/hoodies/what-the-fuck-is-matcha.webp", "slug": "what-the-fuck-is-matcha", "thumb": "images/hoodies/what-the-fuck-is-matcha-sm.webp"}];
+const T=[{"name": "Airdrop Me", "color": "White", "desc": "“Airdrop me some house music” in red brush lettering around a blue swirl sun, WLKR SOCIETY.", "img": "images/tees/airdrop-me.webp", "slug": "airdrop-me", "thumb": "images/tees/airdrop-me-sm.webp"}, {"name": "House Rules", "color": "White", "desc": "A big red apple with handwritten house rules: be you, share ideas, ok to make mistakes, emotions ok.", "img": "images/tees/house-rules.webp", "slug": "house-rules", "thumb": "images/tees/house-rules-sm.webp"}, {"name": "Need Money 4 Porsche", "color": "White", "desc": "Need money 4 Porsche: three marker-drawn classic sports cars in blue, red and green inside a red frame.", "img": "images/tees/need-money-4-porsche.webp", "slug": "need-money-4-porsche", "thumb": "images/tees/need-money-4-porsche-sm.webp"}, {"name": "Saint-Tropez", "color": "White", "desc": "Saint-Tropez in blue script over a sketched still life: martini, bottle, cash, cigar and car keys.", "img": "images/tees/saint-tropez.webp", "slug": "saint-tropez", "thumb": "images/tees/saint-tropez-sm.webp"}, {"name": "I Flirt as a Joke", "color": "White", "desc": "“I flirt as a joke and panic when it works” in bold red, signed wlkr.", "img": "images/tees/i-flirt-as-a-joke.webp", "slug": "i-flirt-as-a-joke", "thumb": "images/tees/i-flirt-as-a-joke-sm.webp"}, {"name": "Do Whatever Makes You Happy", "color": "Navy", "desc": "“Do whatever the f*** makes you happy” in rainbow chalk lettering, WLKR CLUB.", "img": "images/tees/do-whatever-makes-you-happy.webp", "slug": "do-whatever-makes-you-happy", "thumb": "images/tees/do-whatever-makes-you-happy-sm.webp"}, {"name": "I Date Them", "color": "White", "desc": "“I don’t make mistakes, I date them” in deep red, signed wlkr®.", "img": "images/tees/i-date-them.webp", "slug": "i-date-them", "thumb": "images/tees/i-date-them-sm.webp"}, {"name": "F*** 9-5", "color": "White", "desc": "Red brush lettering over a Roman-numeral clock face.", "img": "images/tees/f-9-5.webp", "slug": "f-9-5", "thumb": "images/tees/f-9-5-sm.webp"}, {"name": "Tutto Passa", "color": "White", "desc": "Tutto Passa in black script above three galloping horses.", "img": "images/tees/tutto-passa.webp", "slug": "tutto-passa", "thumb": "images/tees/tutto-passa-sm.webp"}, {"name": "What Is Matcha", "color": "White", "desc": "“What the f*** is matcha” in blue, hand-drawn with two bottles.", "img": "images/tees/what-is-matcha.webp", "slug": "what-is-matcha", "thumb": "images/tees/what-is-matcha-sm.webp"}, {"name": "Très Hot", "color": "White", "desc": "Très hot in chunky black letters stacked between a red and an orange shape.", "img": "images/tees/tres-hot.webp", "slug": "tres-hot", "thumb": "images/tees/tres-hot-sm.webp"}, {"name": "Amalfi Sails", "color": "White", "desc": "Amalfi Sails: three panels of lemons and blossoms, with Capri, Amalfi Coast and Marina Grande.", "img": "images/tees/amalfi-sails.webp", "slug": "amalfi-sails", "thumb": "images/tees/amalfi-sails-sm.webp"}, {"name": "Souls Are Rare", "color": "White", "desc": "“Souls are rare, pretty faces are everywhere.” Handwritten in red, *WLKR CLUB.", "img": "images/tees/souls-are-rare.webp", "slug": "souls-are-rare", "thumb": "images/tees/souls-are-rare-sm.webp"}, {"name": "So Much Love", "color": "White", "desc": "“I have so so so much love for you in my heart that it doesn’t fit.” Black lettering over a red heart.", "img": "images/tees/so-much-love.webp", "slug": "so-much-love", "thumb": "images/tees/so-much-love-sm.webp"}];
+// Ralph Lauren price per piece, in US dollars. Change these two numbers to your real prices.
+const RL_PRICE={zip:30,crew:30};
+// ---------- PRODUCT PHOTOS ----------
+// For each product you can add real photos: on a model (boy and/or girl), a flat lay and a fabric close-up.
+// 1. Make a folder images/photos/<product-slug>/  (the slug is the product name in lowercase with dashes,
+//    for example "house-music", "airdrop-me", "navy-quarter-zip". The full list is in images/photos/README.txt)
+// 2. Put the photos in it. Name them so the caption is right:
+//      model-boy.jpg, model-girl.jpg  -> "On model"
+//      flat.jpg                       -> "Flat lay"
+//      fabric.jpg                     -> "Fabric close-up"
+// 3. List the file names below, in the order they should show. Products not listed keep the current pictures.
+const PHOTOS={
+  // "house-music": ["model-boy.jpg","model-girl.jpg","flat.jpg","fabric.jpg"],
+};
+const R=[{"name": "Navy Quarter-Zip", "color": "Navy", "sub": "zip", "desc": "Cable-knit quarter-zip with a ribbed mock neck, a leather-tab zip pull and an embroidered white Pony on the chest.", "img": "images/ralph-lauren/navy-quarter-zip.webp", "slug": "navy-quarter-zip", "thumb": "images/ralph-lauren/navy-quarter-zip-sm.webp"}, {"name": "Cream Quarter-Zip", "color": "Cream", "sub": "zip", "desc": "Cable-knit quarter-zip with a ribbed mock neck, a leather-tab zip pull and an embroidered navy Pony on the chest.", "img": "images/ralph-lauren/cream-quarter-zip.webp", "slug": "cream-quarter-zip", "thumb": "images/ralph-lauren/cream-quarter-zip-sm.webp"}, {"name": "Black Quarter-Zip", "color": "Black", "sub": "zip", "desc": "Cable-knit quarter-zip with a ribbed mock neck, a leather-tab zip pull and an embroidered red Pony on the chest.", "img": "images/ralph-lauren/black-quarter-zip.webp", "slug": "black-quarter-zip", "thumb": "images/ralph-lauren/black-quarter-zip-sm.webp"}, {"name": "Black Crewneck", "color": "Black", "sub": "crew", "desc": "Classic cable-knit crewneck sweater with ribbed cuffs and hem and an embroidered red Pony on the chest.", "img": "images/ralph-lauren/black-crewneck.webp", "slug": "black-crewneck", "thumb": "images/ralph-lauren/black-crewneck-sm.webp"}, {"name": "Cream Crewneck", "color": "Cream", "sub": "crew", "desc": "Classic cable-knit crewneck sweater with ribbed cuffs and hem and an embroidered navy Pony on the chest.", "img": "images/ralph-lauren/cream-crewneck.webp", "slug": "cream-crewneck", "thumb": "images/ralph-lauren/cream-crewneck-sm.webp"}];
+const $=function(s){return document.querySelector(s)};
+const grid=$('#grid'),dlg=$('#dlg'),menu=$('#menu'),scrim=$('#scrim'),burger=$('.burger');
+let cur=null,size='',qty=1,last=null;
+const lock=function(on){document.documentElement.style.overflow=on?'hidden':''};
+const io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1}):null;
+const reveal=function(el){el.classList.add('rv');if(io){io.observe(el)}else{el.classList.add('in')}};
+const WA='https://wa.me/96181125034';
+function money(n){return '$'+(Math.round(n*100)/100)}
+function hint(){const el=$('#m-hint');el.classList.remove('warn');el.textContent=size?'Your order message will be typed out for you in WhatsApp. Just hit send.':'Pick a size, then tap order.'}
+function total(){const u=parseFloat(cur.price.slice(1));$('#q-val').textContent=qty;$('#m-total').textContent='Total: '+money(u*qty)+(qty>1?' ('+qty+' × '+cur.price+')':'')}
+function copy(t){
+  function fb(){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(fb)}else{fb()}}catch(e){fb()}
+}
+let tt=null;
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){el.classList.remove('show')},5000)}
+function openItem(p,btn){
+  cur=p;size='';qty=1;last=btn;
+  $('#m-price').textContent=p.price;$('#m-bundle').hidden=p.kind!=='hoodie';
+  const rl=p.k==='rl';
+  buildGal(p);
+  $('#m-print').hidden=rl;$('#sg-open').hidden=rl;
+  $('#m-name').textContent=p.name;$('#m-desc').textContent=p.desc;$('#m-color').textContent=p.color;
+  dlg.querySelectorAll('.sizes button').forEach(function(b){b.setAttribute('aria-pressed','false')});
+  hint();total();lock(true);dlg.scrollTop=0;dlg.showModal();
+}
+function buildGal(p){
+  const gal=$('#gal'),dots=dlg.querySelector('.dots'),rl=p.k==='rl',own=PHOTOS[p.slug]||[];
+  const S=[];
+  function cap(f){f=f.toLowerCase();return f.indexOf('model')===0?'On model':f.indexOf('flat')===0?'Flat lay':f.indexOf('fab')===0||f.indexOf('close')===0?'Fabric close-up':'Photo'}
+  own.forEach(function(f){const c=cap(f);S.push({cls:'photo'+(c==='Fabric close-up'?' fab':''),src:'images/photos/'+p.slug+'/'+f,cap:c,alt:p.name+' '+p.kind+', '+c.toLowerCase()})});
+  const hasFlat=own.some(function(f){return cap(f)==='Flat lay'}),hasFab=own.some(function(f){return cap(f)==='Fabric close-up'});
+  if(!hasFlat)S.push({cls:'',src:p.img,cap:rl?'Front':'Back',alt:p.name+' '+p.kind+(rl?', front':', back')});
+  if(!hasFab)S.push({cls:'zoom'+(p.kind==='T-shirt'?' tee':''),src:p.img,cap:rl?'Knit close-up':'Print close-up',alt:'Close-up of the '+p.name+(rl?' knit':' print')});
+  if(!own.length)S.push({cls:'poster',src:p.img,cap:'Lookbook',alt:''});
+  gal.innerHTML='';dots.innerHTML='';
+  S.forEach(function(x,k){
+    const f=document.createElement('figure');f.className='sl '+x.cls;
+    if(x.cls==='poster'){const pn=document.createElement('span');pn.className='pn';pn.setAttribute('aria-hidden','true');pn.textContent=p.name;f.appendChild(pn)}
+    const im=document.createElement('img');im.alt=x.alt;im.decoding='async';if(k>0)im.loading='lazy';im.src=x.src;f.appendChild(im);
+    if(x.cls==='poster'){const pb=document.createElement('span');pb.className='pb';pb.setAttribute('aria-hidden','true');pb.textContent='wlkr club';f.appendChild(pb)}
+    const fc=document.createElement('figcaption');fc.textContent=x.cap;f.appendChild(fc);
+    gal.appendChild(f);
+    const d=document.createElement('button');d.type='button';d.setAttribute('role','tab');d.setAttribute('aria-label','Photo '+(k+1)+': '+x.cap);
+    d.addEventListener('click',function(){goTo(k)});dots.appendChild(d);
+  });
+  gal.scrollLeft=0;setDot(0);
+}
+function setDot(n){dlg.querySelectorAll('.dots button').forEach(function(d,k){d.setAttribute('aria-selected',String(k===n))})}
+function goTo(n){const g=$('#gal');n=Math.max(0,Math.min(g.children.length-1,n));g.scrollTo({left:n*g.clientWidth,behavior:'smooth'});setDot(n)}
+function closeItem(){
+  if(!dlg.open||dlg.classList.contains('out'))return;
+  dlg.classList.add('out');
+  setTimeout(function(){dlg.close();dlg.classList.remove('out');lock(false);if(last)last.focus()},180);
+}
+function build(list,el,kind,price,k){list.forEach(function(p,i){
+  p.kind=kind;p.price=typeof price==='function'?price(p):price;p.k=k;const pr=p.price;
+  const b=document.createElement('button');
+  b.className='card';b.type='button';b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-label',p.name+' '+kind+', '+pr+'. View details');
+  b.style.setProperty('--d',(i%4)*70+'ms');
+  b.innerHTML='<span class="pic"><img alt="" decoding="async" loading="lazy"></span><span class="lab"><span class="nm"></span><span class="pr"></span></span>';
+  const im=b.querySelector('img');im.src=p.thumb;im.srcset=p.thumb+' 420w, '+p.img+' 820w';im.sizes='(min-width:72rem) 17rem, (min-width:48rem) 30vw, 46vw';im.alt='';
+  b.querySelector('.nm').textContent=p.name;b.querySelector('.pr').textContent=pr;
+  b.addEventListener('click',function(){openItem(p,b)});
+  el.appendChild(b);reveal(b);
+})}
+build(P,grid,'hoodie','$25','hoodie');
+build(T,$('#grid-tees'),'T-shirt','$17','tee');
+const rlP=function(p){return '$'+RL_PRICE[p.sub]};
+build(R.filter(function(p){return p.sub==='zip'}),$('#grid-rl-zip'),'sweater',rlP,'rl');
+build(R.filter(function(p){return p.sub==='crew'}),$('#grid-rl-crew'),'sweater',rlP,'rl');
+(function(){const lo=Math.min(RL_PRICE.zip,RL_PRICE.crew),hi=Math.max(RL_PRICE.zip,RL_PRICE.crew);document.querySelectorAll('.rl-from').forEach(function(e){e.textContent=(lo===hi?'$':'from $')+lo});document.querySelectorAll('.rl-lane').forEach(function(e){e.textContent=lo===hi?'All $'+lo:'From $'+lo+', crewnecks and quarter-zips'})})();
+
+// ---------- home animation ----------
+const ALL=P.concat(T);
+const pick=[P[4],R[0],P[6],T[5],R[3],P[3],T[13],R[1]];
+const spots=window.innerWidth>=900?[[-3,6],[13,40],[82,4],[90,34],[-4,66],[86,66],[22,84],[66,86]]:[[-5,4],[30,2],[64,3],[85,26],[-8,60],[86,58],[14,80],[64,82]];
+const pile=$('#pile');
+pick.forEach(function(p,i){
+  const d=document.createElement('div');d.className='pz';
+  d.style.left=spots[i][0]+'%';d.style.top=spots[i][1]+'%';
+  d.style.setProperty('--z',(i%3+1)*6);
+  d.innerHTML='<div class="fall"><img alt="" decoding="async"></div>';
+  d.querySelector('.fall').style.setProperty('--dl',(i*80)+'ms');
+  const im=d.querySelector('img');im.src=p.thumb;im.style.setProperty('--r',((i*37)%40-20)+'deg');
+  im.style.setProperty('--dl',(i*80)+'ms');
+  pile.appendChild(d);
+});
+const hero=$('.hero');
+function par(x,y){pile.querySelectorAll('.pz').forEach(function(z){z.style.setProperty('--px',x);z.style.setProperty('--py',y)})}
+hero.addEventListener('pointermove',function(e){const r=hero.getBoundingClientRect();par((e.clientX-r.left)/r.width-.5,(e.clientY-r.top)/r.height-.5)});
+hero.addEventListener('pointerleave',function(){par(0,0)});
+window.addEventListener('deviceorientation',function(e){if(e.gamma==null)return;par(Math.max(-.5,Math.min(.5,e.gamma/60)),Math.max(-.5,Math.min(.5,(e.beta-45)/60)))});
+function fill(el,list){let html='';for(let k=0;k<2;k++)list.forEach(function(){html+='<img alt="" decoding="async" loading="lazy">'});el.innerHTML=html;
+  el.querySelectorAll('img').forEach(function(im,i){im.src=list[i%list.length].thumb})}
+fill($('#rail1'),P.concat(R.slice(0,3),T.slice(0,4)));
+fill($('#rail2'),T.concat(R.slice(3),P.slice(0,4)));
+const W=['house music','porsche','champagne','st. tropez','ralph lauren','tennis','après ski','old money','expensive taste'];
+let wh='';for(let k=0;k<2;k++)W.forEach(function(w){wh+='<span>'+w+'</span>'});$('#words').innerHTML=wh;
+let sy=0,ticking=false;
+window.addEventListener('scroll',function(){sy=window.scrollY;if(!ticking){ticking=true;requestAnimationFrame(function(){document.querySelectorAll('.strip').forEach(function(s){s.style.setProperty('--s',sy)});ticking=false})}},{passive:true});
+document.querySelectorAll('.lane .stack').forEach(function(st,j){
+  const list={P:P,T:T,R:R}[st.dataset.src];
+  list.forEach(function(p,i){const im=document.createElement('img');im.alt='';im.decoding='async';im.loading='lazy';im.src=p.thumb;if(i===0)im.classList.add('on');st.appendChild(im)});
+  let n=0;const ims=st.querySelectorAll('img');
+  setInterval(function(){if(document.hidden||$('#page-home').hidden)return;ims[n].classList.remove('on');n=(n+1)%ims.length;ims[n].classList.add('on')},1400+j*300);
+});
+document.querySelectorAll('#page-home .rv').forEach(reveal);
+const pages={home:$('#page-home'),hoodies:$('#page-hoodies'),tees:$('#page-tees'),ralph:$('#page-rl'),refunds:$('#page-refunds'),privacy:$('#page-privacy'),terms:$('#page-terms'),cookies:$('#page-cookies')},bundles=$('#bundles');
+function route(first){
+  const hsh=location.hash.slice(1);
+  const name=pages[hsh]?hsh:(hsh==='bundles'||hsh==='collection'?'hoodies':'home');
+  $('#tabs').hidden=!(name==='hoodies'||name==='tees'||name==='ralph');
+  Object.keys(pages).forEach(function(k){
+    const on=k===name;pages[k].hidden=!on;
+    if(on&&!first){pages[k].classList.remove('enter');void pages[k].offsetWidth;pages[k].classList.add('enter');
+      pages[k].querySelectorAll('.rv').forEach(function(c){c.classList.remove('in');void c.offsetWidth;c.classList.add('in')})}
+  });
+  bundles.hidden=name!=='hoodies';
+  document.querySelectorAll('.tab').forEach(function(t){if(t.dataset.page===name)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+  if(!first&&pages[hsh]){if(['home','refunds','privacy','terms','cookies'].indexOf(name)>-1)window.scrollTo(0,0);else $('.tabs').scrollIntoView({block:'start'})}
+  if(hsh==='bundles')setTimeout(function(){bundles.scrollIntoView({block:'start'})},30);
+  if(!first&&pages[hsh]&&['refunds','privacy','terms','cookies'].indexOf(name)>-1){const h2=pages[name].querySelector('h2');if(h2){h2.tabIndex=-1;h2.focus({preventScroll:true})}}
+}
+window.addEventListener('hashchange',function(){route(false)});
+route(true);
+document.querySelectorAll('.bundle').forEach(reveal);
+dlg.querySelectorAll('.sizes button').forEach(function(b){b.addEventListener('click',function(){
+  size=b.textContent;
+  dlg.querySelectorAll('.sizes button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+  hint();
+})});
+(function(){const g=$('#gal');let t=null;
+  g.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){setDot(Math.round(g.scrollLeft/g.clientWidth))},60)},{passive:true});
+  dlg.querySelector('.ga.prev').addEventListener('click',function(){goTo(Math.round(g.scrollLeft/g.clientWidth)-1)});
+  dlg.querySelector('.ga.next').addEventListener('click',function(){goTo(Math.round(g.scrollLeft/g.clientWidth)+1)});
+  g.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();goTo(Math.round(g.scrollLeft/g.clientWidth)+1)}if(e.key==='ArrowLeft'){e.preventDefault();goTo(Math.round(g.scrollLeft/g.clientWidth)-1)}});
+})();
+$('#q-minus').addEventListener('click',function(){if(qty>1){qty--;total()}});
+$('#q-plus').addEventListener('click',function(){if(qty<20){qty++;total()}});
+$('#m-order').addEventListener('click',function(e){
+  if(!size){e.preventDefault();const el=$('#m-hint');el.textContent='Pick a size first.';el.classList.add('warn');
+    const s=dlg.querySelector('.sizes');s.classList.remove('shake');void s.offsetWidth;s.classList.add('shake');s.querySelector('button').focus();return}
+  const u=parseFloat(cur.price.slice(1));
+  this.href=WA+'?text='+encodeURIComponent('Hi wlkr club! I would like to order:\n\nItem: '+(cur.k==='rl'?'Ralph Lauren '+cur.name:cur.name+' '+cur.kind)+'\nSize: '+size+'\nQuantity: '+qty+'\nTotal: '+money(u*qty)+'\n\nMy name:\nDelivery address:');
+});
+document.querySelectorAll('.bundle .btn').forEach(function(b){b.addEventListener('click',function(){
+  const art=b.closest('.bundle'),n=parseInt(art.querySelector('.n').textContent,10),pr=art.querySelector('.pr').textContent;
+  let lines='';for(let i=1;i<=n;i++)lines+='\n'+i+'. Design: ______  Size: __';
+  b.href=WA+'?text='+encodeURIComponent('Hi wlkr club! I would like the '+n+' hoodies for '+pr+' bundle.\n'+lines+'\n\nMy name:\nDelivery address:');
+})});
+dlg.querySelector('.x').addEventListener('click',closeItem);
+dlg.addEventListener('cancel',function(e){e.preventDefault();closeItem()});
+dlg.addEventListener('click',function(e){if(e.target===dlg)closeItem()});
+function toggleMenu(on){
+  menu.classList.toggle('open',on);scrim.classList.toggle('open',on);
+  burger.setAttribute('aria-expanded',String(on));lock(on);
+  if(on){setTimeout(function(){menu.querySelector('.x').focus()},50)}else{burger.focus()}
+}
+menu.addEventListener('keydown',function(e){
+  if(e.key!=='Tab')return;
+  const f=menu.querySelectorAll('button,a');const a=f[0],z=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+  else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}
+});
+burger.addEventListener('click',function(){toggleMenu(true)});
+scrim.addEventListener('click',function(){toggleMenu(false)});
+menu.querySelector('.x').addEventListener('click',function(){toggleMenu(false)});
+menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');scrim.classList.remove('open');burger.setAttribute('aria-expanded','false');lock(false)})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open'))toggleMenu(false)});
+
+// ---------- size guide ----------
+// Measurements in cm, garment laid flat: [A chest armpit to armpit, B length shoulder to hem, C sleeve]. Change these to your real numbers.
+const SG={hoodie:{S:[52,68,61],M:[55,71,62],L:[58,74,63],XL:[61,76,64]},tee:{S:[48,69,20],M:[51,72,21],L:[54,75,22],XL:[57,77,23]}};
+const SZ=['S','M','L','XL'];
+const sg=$('#sg'),sgBody=$('#sg-body'),sgH=$('#sg-h'),sgW=$('#sg-w');
+let sgK='hoodie',sgU='cm',sgS='M',sgFit=0,sgFrom=null,sgBack=null,sgM=-1;
+function sgF(cm){return sgU==='cm'?String(cm):String(Math.round(cm/2.54*2)/2)}
+function sgRec(){
+  const h=+sgH.value,w=+sgW.value;
+  const hi=h<166?0:h<176?1:h<186?2:3,wi=w<60?0:w<73?1:w<86?2:3;
+  const raw=Math.max(hi,wi)+sgFit;
+  return {s:SZ[Math.min(raw,3)],over:raw>3};
+}
+function sgMark(i){
+  sg.querySelectorAll('.sg-fig .m').forEach(function(g){g.classList.toggle('on',+g.dataset.m===i)});
+  sg.querySelectorAll('.sg-table [data-m]').forEach(function(c){c.classList.toggle('hl',+c.dataset.m===i)});
+}
+function sgRender(){
+  sg.querySelectorAll('[data-sk]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.sk===sgK))});
+  sg.querySelectorAll('[data-su]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.su===sgU))});
+  sg.querySelectorAll('[data-sf]').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.sf===sgFit))});
+  $('#sg-fig').className='sg-fig k-'+sgK;
+  $('#sg-uname').textContent=sgU==='cm'?'centimetres':'inches';
+  const rows=SG[sgK];let html='';
+  SZ.forEach(function(s){
+    html+='<tr data-s="'+s+'" tabindex="0"'+(s===sgS?' class="on"':'')+' aria-label="Size '+s+'"><th scope="row">'+s+'</th>';
+    rows[s].forEach(function(v,i){html+='<td data-m="'+i+'">'+sgF(v)+'</td>'});
+    html+='</tr>';
+  });
+  sgBody.innerHTML=html;
+  sg.querySelectorAll('.sg-fig .m text').forEach(function(t){const i=+t.parentNode.dataset.m;t.textContent='ABC'[i]+' '+sgF(rows[sgS][i])+(sgU==='in'?'"':'')});
+  sgMark(sgM);
+  const h=+sgH.value,w=+sgW.value,inch=Math.round(h/2.54);
+  $('#sg-hv').textContent=sgU==='cm'?h+' cm':Math.floor(inch/12)+'′'+(inch%12)+'″';
+  $('#sg-wv').textContent=sgU==='cm'?w+' kg':Math.round(w*2.2046)+' lb';
+  const r=sgRec();
+  $('#sg-rec').innerHTML='We’d go with <b>'+r.s+'</b>'+(r.over?'. XL is our biggest size, so it will fit a bit closer.':sgFit?' for a roomy, oversized look.':'.');
+  const use=$('#sg-use'),shop=$('#sg-shop');
+  const kindOk=sgFrom==='item'&&cur&&((cur.kind==='T-shirt')===(sgK==='tee'));
+  use.hidden=!kindOk;use.textContent='Choose size '+sgS;
+  shop.hidden=sgFrom==='item';shop.href=sgK==='tee'?'#tees':'#hoodies';shop.textContent=sgK==='tee'?'Shop T-shirts':'Shop hoodies';
+}
+function openGuide(kind,from,back){
+  sgK=kind;sgFrom=from;sgBack=back||document.activeElement;sgM=-1;
+  sgS=(from==='item'&&size&&SZ.indexOf(size)>-1)?size:sgRec().s;
+  sgRender();lock(true);sg.scrollTop=0;sg.showModal();
+}
+function closeGuide(){
+  if(!sg.open||sg.classList.contains('out'))return;
+  sg.classList.add('out');
+  setTimeout(function(){sg.close();sg.classList.remove('out');if(!dlg.open)lock(false);if(sgBack&&sgBack.focus)sgBack.focus()},180);
+}
+$('#sg-open').addEventListener('click',function(){openGuide(cur&&cur.kind==='T-shirt'?'tee':'hoodie','item',this)});
+document.querySelectorAll('.sub .sg-link').forEach(function(b){b.addEventListener('click',function(){openGuide(b.dataset.sgk,'page',b)})});
+$('#menu-sg').addEventListener('click',function(e){e.preventDefault();openGuide(location.hash==='#tees'?'tee':'hoodie','menu',burger)});
+sg.querySelectorAll('[data-sk]').forEach(function(b){b.addEventListener('click',function(){sgK=b.dataset.sk;sgRender()})});
+sg.querySelectorAll('[data-su]').forEach(function(b){b.addEventListener('click',function(){sgU=b.dataset.su;sgRender()})});
+sg.querySelectorAll('[data-sf]').forEach(function(b){b.addEventListener('click',function(){sgFit=+b.dataset.sf;sgS=sgRec().s;sgRender()})});
+[sgH,sgW].forEach(function(r){r.addEventListener('input',function(){sgS=sgRec().s;sgRender()})});
+sgBody.addEventListener('click',function(e){const tr=e.target.closest('tr');if(tr){sgS=tr.dataset.s;sgRender();sgBody.querySelector('tr[data-s="'+sgS+'"]').focus()}});
+sgBody.addEventListener('keydown',function(e){const tr=e.target.closest('tr');if(tr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sgS=tr.dataset.s;sgRender();sgBody.querySelector('tr[data-s="'+sgS+'"]').focus()}});
+sg.querySelectorAll('thead [data-m]').forEach(function(th){th.addEventListener('click',function(){const i=+th.dataset.m;sgM=sgM===i?-1:i;sgMark(sgM)})});
+sg.querySelectorAll('.sg-fig .m').forEach(function(g){g.addEventListener('click',function(){const i=+g.dataset.m;sgM=sgM===i?-1:i;sgMark(sgM)})});
+sg.addEventListener('mouseover',function(e){const c=e.target.closest('[data-m]');if(c&&sg.contains(c))sgMark(+c.dataset.m)});
+sg.addEventListener('mouseout',function(e){const c=e.target.closest('[data-m]');if(c&&!(e.relatedTarget&&c.contains(e.relatedTarget)))sgMark(sgM)});
+$('#sg-use').addEventListener('click',function(){
+  dlg.querySelectorAll('.sizes button').forEach(function(b){if(b.textContent===sgS){b.click();sgBack=b}});
+  closeGuide();
+});
+$('#sg-shop').addEventListener('click',closeGuide);
+sg.querySelector('.x').addEventListener('click',closeGuide);
+sg.addEventListener('cancel',function(e){e.preventDefault();closeGuide()});
+sg.addEventListener('click',function(e){if(e.target===sg)closeGuide()});
+
+// ---------- cart + design studio (added) ----------
+(function(){
+const KEY='wlkr-cart-v1',MAXQ=20;
+// Price of ONE custom hoodie / custom T-shirt. Change these two numbers if custom pieces should cost more.
+const CUSTOM_PRICE={hoodie:25,tee:17};
+const SZL=['S','M','L','XL','2XL','3XL'];
+const COLORS=['White','Off-white','Black','Navy'];
+const HEX={'White':'#ffffff','Off-white':'#efe8d6','Black':'#17191f','Navy':'#16264f'};
+const INK=[['White','#ffffff'],['Black','#111111'],['Red','#e1251b'],['Green','#1fa35b'],['Yellow','#ffd400']];
+const FONTS={
+  sans:{n:'Sans',f:'Outfit, "Avenir Next", system-ui, sans-serif',w:700,st:'normal'},
+  serif:{n:'Serif',f:'Georgia, "Times New Roman", serif',w:700,st:'normal'},
+  script:{n:'Script',f:'"Brush Script MT","Segoe Script","Snell Roundhand",cursive',w:400,st:'italic'},
+  mono:{n:'Mono',f:'"Courier New",Courier,monospace',w:700,st:'normal'}
+};
+const UNIT={hoodie:parseFloat(P[0].price.slice(1)),tee:parseFloat(T[0].price.slice(1))};
+const LISTS={hoodie:P,tee:T,rl:R};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function clamp(v,a,b,d){v=+v;return isNaN(v)?d:Math.max(a,Math.min(b,v))}
+function inkName(hex){for(let i=0;i<INK.length;i++)if(INK[i][1].toLowerCase()===String(hex).toLowerCase())return INK[i][0];return hex}
+function lumOf(hex){const n=parseInt(hex.slice(1),16);return (.299*(n>>16&255)+.587*(n>>8&255)+.114*(n&255))/255}
+function kname(k){return k==='hoodie'?'hoodie':'T-shirt'}
+
+/* ---------- garment drawing ---------- */
+const mc=document.createElement('canvas').getContext('2d');
+const AREA={
+  hoodie:{Front:{x:62,y:80,w:76,h:58},Back:{x:58,y:56,w:84,h:92}},
+  tee:{Front:{x:62,y:56,w:76,h:72},Back:{x:58,y:50,w:84,h:100}}
+};
+function fitSize(lines,f,maxW,maxH,want){
+  mc.font=f.st+' '+f.w+' 100px '+f.f;
+  let wid=0;lines.forEach(function(l){wid=Math.max(wid,mc.measureText(l).width)});
+  let fs=want;if(wid>0)fs=Math.min(fs,maxW/(wid/100));
+  fs=Math.min(fs,maxH/(lines.length*1.12));
+  return Math.max(fs,3);
+}
+function garment(c,o){
+  o=o||{};
+  const hex=HEX[c.color]||'#ffffff',light=lumOf(hex)>.6,back=c.side==='Back';
+  const out='rgba(0,0,0,.55)',ed=light?'rgba(0,0,0,.3)':'rgba(255,255,255,.32)',sh=light?'rgba(0,0,0,.2)':'rgba(0,0,0,.45)';
+  const st='fill="'+hex+'" stroke="'+out+'" stroke-width="1.4" stroke-linejoin="round"';
+  const ln='fill="none" stroke="'+ed+'" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"';
+  let s='';
+  if(c.k==='hoodie'){
+    s+='<path '+st+' d="M70,34 Q64,0 100,2 Q136,0 130,34 Z"/>';
+    s+='<path '+st+' d="M74,30 Q100,'+(back?38:46)+' 126,30 L156,40 Q172,48 178,88 L192,168 L171,173 L157,102 L157,188 L43,188 L43,102 L29,173 L8,168 L22,88 Q28,48 44,40 Z"/>';
+    s+='<path '+ln+' d="M44,40 Q47,70 43,102 M156,40 Q153,70 157,102 M43,176 L157,176"/>';
+    if(back){
+      s+='<path '+st+' d="M66,30 Q100,22 134,30 Q132,62 100,70 Q68,62 66,30 Z"/>';
+      s+='<path '+ln+' d="M100,25 L100,68"/>';
+    }else{
+      s+='<path d="M78,31 Q100,46 122,31 Q118,14 100,14 Q82,14 78,31 Z" fill="'+sh+'"/>';
+      s+='<path '+ln+' d="M94,48 L93,80 M106,48 L107,80 M68,142 L132,142 L140,172 L60,172 Z"/>';
+    }
+  }else{
+    s+='<path '+st+' d="M72,24 Q100,'+(back?33:42)+' 128,24 L168,40 L192,82 L162,96 L156,82 L156,186 L44,186 L44,82 L38,96 L8,82 L32,40 Z"/>';
+    s+='<path fill="none" stroke="'+ed+'" stroke-width="3" stroke-linecap="round" d="M72,24 Q100,'+(back?33:42)+' 128,24"/>';
+    s+='<path '+ln+' d="M44,176 L156,176"/>';
+  }
+  const A=AREA[c.k][c.side==='Back'?'Back':'Front'];
+  if(o.guide)s+='<rect x="'+A.x+'" y="'+A.y+'" width="'+A.w+'" height="'+A.h+'" rx="3" fill="none" stroke="'+(light?'rgba(0,0,0,.35)':'rgba(255,255,255,.4)')+'" stroke-width="1" stroke-dasharray="3 3"/>';
+  const lines=String(c.text||'').split('\n').map(function(x){return x.trim()}).filter(Boolean).slice(0,3);
+  const hasT=lines.length>0,hasA=!!c.art;
+  let ab=null,tb=null;
+  if(hasA&&hasT){ab={x:A.x,y:A.y,w:A.w,h:A.h*.64};tb={x:A.x,y:A.y+A.h*.68,w:A.w,h:A.h*.32}}
+  else if(hasA){ab={x:A.x,y:A.y,w:A.w,h:A.h}}
+  else if(hasT){tb=A}
+  if(ab){
+    const k=clamp(c.as,30,100,80)/100,w=ab.w*k,h=ab.h*k;
+    s+='<image href="'+c.art+'" x="'+(ab.x+(ab.w-w)/2).toFixed(1)+'" y="'+(ab.y+(ab.h-h)/2).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+h.toFixed(1)+'" preserveAspectRatio="xMidYMid meet"/>';
+  }
+  if(tb){
+    const f=FONTS[c.font]||FONTS.sans,want=8+clamp(c.ts,0,100,55)/100*26;
+    const fs=fitSize(lines,f,tb.w,tb.h,want),lh=fs*1.12,y0=tb.y+(tb.h-lines.length*lh)/2+fs*.82;
+    lines.forEach(function(l,i){
+      s+='<text x="'+(tb.x+tb.w/2).toFixed(1)+'" y="'+(y0+i*lh).toFixed(1)+'" text-anchor="middle" font-size="'+fs.toFixed(1)+'" style=\'font-family:'+f.f+';font-weight:'+f.w+';font-style:'+f.st+';fill:'+c.tc+'\'>'+esc(l)+'</text>';
+    });
+  }
+  const lab=o.label?' role="img" aria-label="'+esc(o.label)+'"':' aria-hidden="true"';
+  return '<svg viewBox="-6 0 212 196"'+lab+'>'+s+'</svg>';
+}
+function cleanCfg(c){
+  if(!c||(c.k!=='hoodie'&&c.k!=='tee'))return null;
+  return {
+    k:c.k,color:COLORS.indexOf(c.color)>-1?c.color:'White',side:c.side==='Back'?'Back':'Front',
+    text:String(c.text||'').slice(0,60),font:FONTS[c.font]?c.font:'sans',
+    tc:/^#[0-9a-f]{6}$/i.test(c.tc)?c.tc:'#111111',ts:clamp(c.ts,0,100,55),
+    art:(typeof c.art==='string'&&/^data:image\/(png|jpeg|webp|gif);base64,[A-Za-z0-9+\/=]+$/.test(c.art))?c.art:'',
+    artName:String(c.artName||'').slice(0,60),as:clamp(c.as,30,100,80),notes:String(c.notes||'').slice(0,140)
+  };
+}
+
+/* ---------- cart state ---------- */
+function prodOf(it){return (LISTS[it.k]||[]).filter(function(p){return p.name===it.n})[0]}
+function cleanItem(it){
+  if(!it||typeof it!=='object')return null;
+  const q=Math.round(+it.q);if(!(q>=1&&q<=MAXQ)||SZL.indexOf(it.s)<0)return null;
+  if(it.t==='cat'){if(!LISTS[it.k]||!prodOf(it))return null;return {t:'cat',k:it.k,n:it.n,s:it.s,q:q}}
+  if(it.t==='cus'){const c=cleanCfg(it.c);if(!c)return null;return {t:'cus',c:c,s:it.s,q:q}}
+  return null;
+}
+function load(){
+  try{const r=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(r))return [];return r.map(cleanItem).filter(Boolean)}catch(e){return []}
+}
+let items=load();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(items))}catch(e){}}
+function unitPrice(it){return it.t==='cus'?CUSTOM_PRICE[it.c.k]:parseFloat(prodOf(it).price.slice(1))}
+function nameOf(it){return it.t==='cus'?'Custom '+kname(it.c.k):it.k==='rl'?'Ralph Lauren '+it.n:it.n+' '+kname(it.k)}
+function totals(){
+  let reg=0,count=0;
+  items.forEach(function(it){reg+=unitPrice(it)*it.q;count+=it.q});
+  return {count:count,total:reg};
+}
+function add(it){
+  if(it.t==='cat'){
+    const f=items.filter(function(x){return x.t==='cat'&&x.k===it.k&&x.n===it.n&&x.s===it.s})[0];
+    if(f)f.q=Math.min(MAXQ,f.q+it.q);else items.push(it);
+  }else items.push(it);
+  save();refresh();
+  const fab=$('#cart-fab');fab.classList.remove('bump');void fab.offsetWidth;fab.classList.add('bump');
+  toast('Added to cart');
+}
+
+/* ---------- cart dialog ---------- */
+const cart=$('#cart');let cartBack=null,clrT=null;
+function closeDlg(d,back){
+  if(!d.open||d.classList.contains('out'))return;
+  d.classList.add('out');
+  setTimeout(function(){d.close();d.classList.remove('out');if(!document.querySelector('dialog[open]'))lock(false);if(back&&back.focus)back.focus()},180);
+}
+function openCart(){cartBack=document.activeElement;render();lock(true);cart.scrollTop=0;cart.showModal()}
+function refresh(){
+  const n=totals().count,b=$('#cart-n'),fab=$('#cart-fab');
+  b.hidden=n===0;b.textContent=n>99?'99+':n;
+  fab.setAttribute('aria-label','Open cart, '+(n===0?'empty':n+(n===1?' item':' items')));
+  if(cart.open)render();
+}
+function render(){
+  const list=$('#cart-list'),sum=$('#cart-sum'),ord=$('#cart-order'),clr=$('#cart-clear'),note=$('#cart-note');
+  clr.textContent='Clear cart';clearTimeout(clrT);
+  if(!items.length){
+    list.innerHTML='<p class="ct-empty">Your cart is empty. Add a few pieces and order them all in one go.</p><div class="ct-go"><a class="btn" href="#hoodies">Shop hoodies</a><a class="btn" href="#tees">Shop T-shirts</a><button class="btn ghost" type="button" data-cxopen="hoodie">Design your own</button></div>';
+    sum.innerHTML='';note.hidden=true;ord.hidden=true;clr.hidden=true;return;
+  }
+  let h='<ul class="ct-list">';
+  items.forEach(function(it,i){
+    let meta,pic;
+    if(it.t==='cat'){
+      const p=prodOf(it);meta=esc(p.color)+' · Size '+esc(it.s);pic='<img alt="" data-i="'+i+'">';
+    }else{
+      const c=it.c;meta=esc(c.color)+' · '+c.side+' print · Size '+esc(it.s);
+      const tx=c.text.split('\n').map(function(x){return x.trim()}).filter(Boolean).join(' / ');
+      if(tx)meta+='<br>“'+esc(tx.length>40?tx.slice(0,40)+'…':tx)+'”';
+      if(c.art)meta+='<br>Artwork: '+esc(c.artName||'image');
+      pic=garment(c,{});
+    }
+    h+='<li class="ct-item"><div class="ct-pic">'+pic+'</div><div><p class="ct-name">'+esc(nameOf(it))+'</p><p class="ct-meta">'+meta+'</p>'
+      +'<div class="ct-row"><div class="qty" role="group" aria-label="Quantity"><button type="button" data-a="m" data-i="'+i+'" aria-label="Decrease quantity of '+esc(nameOf(it))+'">−</button><output>'+it.q+'</output><button type="button" data-a="p" data-i="'+i+'" aria-label="Increase quantity of '+esc(nameOf(it))+'">+</button></div><span class="ct-price">'+money(unitPrice(it)*it.q)+'</span></div></div>'
+      +'<button class="ct-rm" type="button" data-a="r" data-i="'+i+'" aria-label="Remove '+esc(nameOf(it))+' from cart"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></li>';
+  });
+  h+='</ul>';
+  list.innerHTML=h;
+  list.querySelectorAll('img[data-i]').forEach(function(im){im.src=prodOf(items[+im.dataset.i]).thumb});
+  const t=totals();
+  let s='<div class="ct-sum"><p class="ct-line"><span>Items ('+t.count+')</span><span>'+money(t.total)+'</span></p>';
+  s+='<p class="ct-line tot"><span>Total</span><span>'+money(t.total)+'</span></p></div>';
+  sum.innerHTML=s;
+  const hasArt=items.some(function(it){return it.t==='cus'&&it.c.art});
+  note.textContent='Delivery fee depends on your area and we confirm it on WhatsApp. You pay cash on delivery.'+(hasArt?' Your artwork can’t be attached automatically, so send the image file in the WhatsApp chat once it opens.':'');
+  note.hidden=false;ord.hidden=false;clr.hidden=false;
+}
+function orderMsg(){
+  const t0=totals();let t='Hi wlkr club! I would like to order:\n';
+  items.forEach(function(it,i){
+    t+='\n'+(i+1)+'. '+nameOf(it)+'\n   Size: '+it.s+'\n   Quantity: '+it.q+'\n';
+    if(it.t==='cus'){
+      const c=it.c,tx=c.text.split('\n').map(function(x){return x.trim()}).filter(Boolean).slice(0,3);
+      t+='   Color: '+c.color+'\n   Print on: '+c.side+'\n';
+      if(tx.length)t+='   Text: "'+tx.join(' / ')+'" ('+FONTS[c.font].n+', '+inkName(c.tc)+')\n';
+      if(c.art)t+='   Artwork: '+(c.artName||'image')+' (I will send the file in this chat)\n';
+      if(c.notes)t+='   Notes: '+c.notes+'\n';
+    }
+    t+='   Price: '+money(unitPrice(it)*it.q)+'\n';
+  });
+  t+='\nTotal: '+money(t0.total)+' (delivery fee extra)\n\nMy name:\nDelivery address:';
+  return t;
+}
+$('#cart-fab').addEventListener('click',openCart);
+$('#cart-order').addEventListener('click',function(e){
+  if(!items.length){e.preventDefault();return}
+  this.href=WA+'?text='+encodeURIComponent(orderMsg());
+});
+$('#cart-list').addEventListener('click',function(e){
+  const g=e.target.closest('[data-cxopen]');
+  if(g){closeDlg(cart,null);openStudio(g.dataset.cxopen,cartBack);return}
+  const l=e.target.closest('a[href^="#"]');
+  if(l){closeDlg(cart,null);return}
+  const b=e.target.closest('button[data-a]');if(!b)return;
+  const i=+b.dataset.i,a=b.dataset.a,it=items[i];if(!it)return;
+  if(a==='p'&&it.q<MAXQ)it.q++;
+  else if(a==='m'&&it.q>1)it.q--;
+  else if(a==='r')items.splice(i,1);
+  save();refresh();
+  const nb=$('#cart-list').querySelector('button[data-a="'+a+'"][data-i="'+i+'"]');
+  if(nb)nb.focus();else cart.querySelector('.x').focus();
+});
+$('#cart-clear').addEventListener('click',function(){
+  if(this.textContent==='Clear cart'){
+    this.textContent='Tap again to clear';clearTimeout(clrT);
+    const me=this;clrT=setTimeout(function(){me.textContent='Clear cart'},3000);return;
+  }
+  items=[];save();refresh();cart.querySelector('.x').focus();
+});
+cart.querySelector('.x').addEventListener('click',function(){closeDlg(cart,cartBack)});
+cart.addEventListener('cancel',function(e){e.preventDefault();closeDlg(cart,cartBack)});
+cart.addEventListener('click',function(e){if(e.target===cart)closeDlg(cart,cartBack)});
+
+/* ---------- add from a product page ---------- */
+$('#m-add').addEventListener('click',function(){
+  if(!size){
+    const el=$('#m-hint');el.textContent='Pick a size first.';el.classList.add('warn');
+    const s=dlg.querySelector('.sizes');s.classList.remove('shake');void s.offsetWidth;s.classList.add('shake');s.querySelector('button').focus();return;
+  }
+  add({t:'cat',k:cur.k,n:cur.name,s:size,q:qty});
+  closeItem();
+});
+
+/* ---------- design studio ---------- */
+const cust=$('#cust');let studioBack=null;
+const cx={k:'hoodie',color:'White',side:'Front',text:'',font:'sans',tc:'#111111',ts:55,art:'',artName:'',as:80,notes:'',sz:'',q:1};
+$('#cx-gc').innerHTML=COLORS.map(function(c){return '<button type="button" data-cxc="'+c+'" aria-pressed="false" aria-label="'+c+'" title="'+c+'" style="background:'+HEX[c]+'"></button>'}).join('');
+$('#cx-tc').innerHTML=INK.map(function(c){return '<button type="button" data-cxt="'+c[1]+'" aria-pressed="false" aria-label="'+c[0]+'" title="'+c[0]+'" style="background:'+c[1]+'"></button>'}).join('');
+$('#cx-fonts').innerHTML=Object.keys(FONTS).map(function(k){return '<button type="button" data-cxf="'+k+'" aria-pressed="false">'+FONTS[k].n+'</button>'}).join('');
+$('#cx-sizes').innerHTML=SZL.map(function(s){return '<button type="button" aria-pressed="false">'+s+'</button>'}).join('');
+function autoText(){
+  if(Math.abs(lumOf(HEX[cx.color])-lumOf(cx.tc))<.28)cx.tc=lumOf(HEX[cx.color])>.5?'#111111':'#ffffff';
+}
+function cxHint(msg,warn){const el=$('#cx-hint');el.textContent=msg;el.classList.toggle('warn',!!warn)}
+function idleHint(){cxHint((cx.text.trim()||cx.art)&&cx.sz?'Looking good. Add it to your cart.':'Add some text or artwork, pick a size, then add to cart.',false)}
+function upd(){
+  const nm=kname(cx.k);
+  $('#cx-fig').innerHTML=garment(cx,{guide:true,label:'Preview of your custom '+cx.color+' '+nm+', '+cx.side.toLowerCase()+' print'});
+  $('#cx-cap').textContent=cx.side+' print';
+  $('#cx-price').textContent=money(CUSTOM_PRICE[cx.k]);
+  $('#cx-cn').textContent='· '+cx.color;$('#cx-tn').textContent='· '+inkName(cx.tc);
+  cust.querySelectorAll('[data-cxk]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.cxk===cx.k))});
+  cust.querySelectorAll('[data-cxc]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.cxc===cx.color))});
+  cust.querySelectorAll('[data-cxs]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.cxs===cx.side))});
+  cust.querySelectorAll('[data-cxf]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.cxf===cx.font))});
+  cust.querySelectorAll('[data-cxt]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.cxt.toLowerCase()===cx.tc.toLowerCase()))});
+  $('#cx-sizes').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(b.textContent===cx.sz))});
+  $('#cx-qv').textContent=cx.q;
+  const u=CUSTOM_PRICE[cx.k];
+  $('#cx-total').textContent='Total: '+money(u*cx.q)+(cx.q>1?' ('+cx.q+' × '+money(u)+')':'');
+  $('#cx-fn').hidden=!cx.art;$('#cx-fn').textContent=cx.art?cx.artName||'Your image':'';
+  $('#cx-rm').hidden=!cx.art;$('#cx-asr').hidden=!cx.art;
+  $('#cx-up').textContent=cx.art?'Replace image':'Upload image';
+}
+function openStudio(k,btn){
+  studioBack=btn||document.activeElement;
+  if(k==='hoodie'||k==='tee')cx.k=k;
+  cx.sz='';cx.q=1;autoText();
+  $('#cx-text').value=cx.text;$('#cx-ts').value=cx.ts;$('#cx-as').value=cx.as;$('#cx-notes').value=cx.notes;
+  upd();idleHint();lock(true);
+  cust.scrollTop=0;const mi=cust.querySelector('.m-info');if(mi)mi.scrollTop=0;
+  cust.showModal();
+}
+cust.addEventListener('click',function(e){
+  if(e.target===cust){closeDlg(cust,studioBack);return}
+  const b=e.target.closest('button');if(!b||!cust.contains(b))return;
+  if(b.dataset.cxk){cx.k=b.dataset.cxk}
+  else if(b.dataset.cxc){cx.color=b.dataset.cxc;autoText()}
+  else if(b.dataset.cxs){cx.side=b.dataset.cxs}
+  else if(b.dataset.cxf){cx.font=b.dataset.cxf}
+  else if(b.dataset.cxt){cx.tc=b.dataset.cxt}
+  else if(b.parentNode.id==='cx-sizes'){cx.sz=b.textContent}
+  else return;
+  upd();idleHint();
+});
+$('#cx-text').addEventListener('input',function(){cx.text=this.value;upd();idleHint()});
+$('#cx-ts').addEventListener('input',function(){cx.ts=+this.value;upd()});
+$('#cx-as').addEventListener('input',function(){cx.as=+this.value;upd()});
+$('#cx-notes').addEventListener('input',function(){cx.notes=this.value});
+$('#cx-qm').addEventListener('click',function(){if(cx.q>1){cx.q--;upd()}});
+$('#cx-qp').addEventListener('click',function(){if(cx.q<MAXQ){cx.q++;upd()}});
+$('#cx-up').addEventListener('click',function(){$('#cx-file').click()});
+$('#cx-rm').addEventListener('click',function(){cx.art='';cx.artName='';upd();idleHint();$('#cx-up').focus()});
+$('#cx-file').addEventListener('change',function(){
+  const f=this.files&&this.files[0];this.value='';if(!f)return;
+  if(!/^image\/(png|jpeg|webp|gif)$/.test(f.type)){cxHint('Please choose a PNG, JPG, WebP or GIF image.',true);return}
+  if(f.size>15*1024*1024){cxHint('That image is over 15 MB. Please choose a smaller one.',true);return}
+  const r=new FileReader();
+  r.onerror=function(){cxHint('We couldn’t read that image. Please try another.',true)};
+  r.onload=function(){
+    const im=new Image();
+    im.onerror=function(){cxHint('We couldn’t read that image. Please try another.',true)};
+    im.onload=function(){
+      const m=Math.max(im.naturalWidth,im.naturalHeight)||1,sc=Math.min(1,900/m);
+      const cv=document.createElement('canvas');cv.width=Math.max(1,Math.round(im.naturalWidth*sc));cv.height=Math.max(1,Math.round(im.naturalHeight*sc));
+      cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);
+      cx.art=cv.toDataURL(f.type==='image/jpeg'?'image/jpeg':'image/png',.88);
+      cx.artName=f.name.slice(0,60);upd();idleHint();
+    };
+    im.src=r.result;
+  };
+  r.readAsDataURL(f);
+});
+$('#cx-add').addEventListener('click',function(){
+  if(!cx.text.trim()&&!cx.art){cxHint('Add some text or upload artwork first.',true);$('#cx-text').focus();return}
+  if(!cx.sz){
+    cxHint('Pick a size first.',true);
+    const s=$('#cx-sizes');s.classList.remove('shake');void s.offsetWidth;s.classList.add('shake');s.querySelector('button').focus();return;
+  }
+  const c=cleanCfg(cx);
+  add({t:'cus',c:c,s:cx.sz,q:cx.q});
+  closeDlg(cust,studioBack);
+});
+cust.querySelector('.x').addEventListener('click',function(){closeDlg(cust,studioBack)});
+cust.addEventListener('cancel',function(e){e.preventDefault();closeDlg(cust,studioBack)});
+
+/* ---------- entry points ---------- */
+document.querySelectorAll('.cx-link[data-cxopen]').forEach(function(b){b.addEventListener('click',function(){openStudio(b.dataset.cxopen,b)})});
+[['hoodie',grid],['tee',$('#grid-tees')]].forEach(function(a,j){
+  const k=a[0],b=document.createElement('button');
+  b.className='card';b.type='button';b.setAttribute('aria-haspopup','dialog');
+  b.setAttribute('aria-label','Design your own '+kname(k)+', from '+money(CUSTOM_PRICE[k])+'. Opens the design studio');
+  b.style.setProperty('--d',((j?T.length:P.length)%4)*70+'ms');
+  b.innerHTML='<span class="pic">'+garment({k:k,color:'White',side:'Front',text:'your\ndesign',font:'sans',tc:'#111111',ts:70,art:'',as:80},{})+'</span><span class="lab"><span class="nm">Design your own</span><span class="pr">from '+money(CUSTOM_PRICE[k])+'</span></span>';
+  b.addEventListener('click',function(){openStudio(k,b)});
+  a[1].appendChild(b);reveal(b);
+});
+refresh();
+})();
+})();
+</script>
+</body>
+</html>
